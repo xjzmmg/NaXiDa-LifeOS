@@ -1,0 +1,57 @@
+{
+  "report_id": "daily-20260524",
+  "generated_at": "2026-05-24",
+  "data_source": "Zepp Cloud (Amazfit BIP 5)",
+  "sync_pipeline": "NaXiDa Pipeline",
+  "period": "2026-05-21 to 2026-05-23",
+  "daily_data": {
+    "2026-05-21": {
+      "steps": 8137,
+      "calories": 419,
+      "sleep_duration_h": 4.53,
+      "sleep_duration_formatted": "4h32m",
+      "bedtime": "02:39",
+      "deep_sleep_pct": 23,
+      "resting_hr": 57
+    },
+    "2026-05-22": {
+      "steps": 6877,
+      "calories": 326,
+      "sleep_duration_h": 6.1,
+      "sleep_duration_formatted": "6h06m",
+      "bedtime": "00:32",
+      "deep_sleep_pct": 23,
+      "resting_hr": 58
+    },
+    "2026-05-23": {
+      "steps": 37,
+      "calories": 5,
+      "sleep_duration_h": 6.3,
+      "sleep_duration_formatted": "6h18m",
+      "bedtime": "01:42",
+      "deep_sleep_pct": 17,
+      "resting_hr": 58
+    }
+  },
+  "tcm_analysis": {
+    "type": "气阴两虚 · 久卧伤气",
+    "key_findings": [
+      "睡眠改善但仍不足（4.5h→6.3h，仍未达7-8h推荐值）",
+      "入睡时间持续偏晚（00:32-02:39），子时胆经失养",
+      "5/23深睡仅17%（理想25-30%）",
+      "5/23活动量异常低（37步），久卧伤气",
+      "静息心率57-58bpm稳定，运动员级别"
+    ],
+    "advice": [
+      "睡眠：争取23:30前入睡，可用酸枣仁茶/百合莲子汤安神",
+      "活动：恢复适度活动（散步30分钟），避免久卧",
+      "饮食：滋阴益气（银耳、山药、黑芝麻），少辛辣燥热",
+      "监测：关注静息心率变化，若持续>65bpm需警惕疲劳累积"
+    ]
+  },
+  "alerts": [
+    "5/23 步数骤降至37步 - 可能休息日/设备未佩戴",
+    "连续三天熬夜（00:32-02:39入睡）",
+    "深睡占比下降趋势（23%→23%→17%）"
+  ]
+}

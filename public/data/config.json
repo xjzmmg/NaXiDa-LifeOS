@@ -1,0 +1,18 @@
+{
+  "target": {
+    "overall": "Pass",
+    "level": "CET-4",
+    "exam_type": "College English Test Band 4"
+  },
+  "exam": {
+    "date": "2026-06-18"
+  },
+  "level": {
+    "current": "Freshman/Sophomore"
+  },
+  "preferences": {
+    "study_hours_per_day": 1,
+    "focus": "Vocabulary & Translation"
+  },
+  "days_left": 31
+}

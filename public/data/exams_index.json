@@ -1,0 +1,155 @@
+[
+  {
+    "id": "cet4_2023-06_Set7",
+    "level": "CET4",
+    "date": "2023-06",
+    "set": "Set7",
+    "audio_path": "/data/cet4/2023-06/Set7/audio.mp3",
+    "questions_path": "/data/cet4/2023-06/Set7/questions.json",
+    "status": "text_only"
+  },
+  {
+    "id": "cet4_2023-06_Set8",
+    "level": "CET4",
+    "date": "2023-06",
+    "set": "Set8",
+    "audio_path": "/data/cet4/2023-06/Set8/audio.mp3",
+    "questions_path": "/data/cet4/2023-06/Set8/questions.json",
+    "status": "text_only"
+  },
+  {
+    "id": "cet4_2023-12_Set1",
+    "level": "CET4",
+    "date": "2023-12",
+    "set": "Set1",
+    "audio_path": "/data/cet4/2023-12/Set1/audio.mp3",
+    "questions_path": "/data/cet4/2023-12/Set1/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2023-12_Set2",
+    "level": "CET4",
+    "date": "2023-12",
+    "set": "Set2",
+    "audio_path": "/data/cet4/2023-12/Set2/audio.mp3",
+    "questions_path": "/data/cet4/2023-12/Set2/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2023-12_Set3",
+    "level": "CET4",
+    "date": "2023-12",
+    "set": "Set3",
+    "audio_path": "/data/cet4/2023-12/Set3/audio.mp3",
+    "questions_path": "/data/cet4/2023-12/Set3/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2023-12_Set4",
+    "level": "CET4",
+    "date": "2023-12",
+    "set": "Set4",
+    "audio_path": "/data/cet4/2023-12/Set4/audio.mp3",
+    "questions_path": "/data/cet4/2023-12/Set4/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2023-12_Set5",
+    "level": "CET4",
+    "date": "2023-12",
+    "set": "Set5",
+    "audio_path": "/data/cet4/2023-12/Set5/audio.mp3",
+    "questions_path": "/data/cet4/2023-12/Set5/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2023-12_Set6",
+    "level": "CET4",
+    "date": "2023-12",
+    "set": "Set6",
+    "audio_path": "/data/cet4/2023-12/Set6/audio.mp3",
+    "questions_path": "/data/cet4/2023-12/Set6/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2024-06_Set1",
+    "level": "CET4",
+    "date": "2024-06",
+    "set": "Set1",
+    "audio_path": "/data/cet4/2024-06/Set1/audio.mp3",
+    "questions_path": "/data/cet4/2024-06/Set1/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2024-06_Set2",
+    "level": "CET4",
+    "date": "2024-06",
+    "set": "Set2",
+    "audio_path": "/data/cet4/2024-06/Set2/audio.mp3",
+    "questions_path": "/data/cet4/2024-06/Set2/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2024-06_Set3",
+    "level": "CET4",
+    "date": "2024-06",
+    "set": "Set3",
+    "audio_path": "/data/cet4/2024-06/Set3/audio.mp3",
+    "questions_path": "/data/cet4/2024-06/Set3/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2024-12_Set1",
+    "level": "CET4",
+    "date": "2024-12",
+    "set": "Set1",
+    "audio_path": "/data/cet4/2024-12/Set1/audio.mp3",
+    "questions_path": "/data/cet4/2024-12/Set1/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2024-12_Set2",
+    "level": "CET4",
+    "date": "2024-12",
+    "set": "Set2",
+    "audio_path": "/data/cet4/2024-12/Set2/audio.mp3",
+    "questions_path": "/data/cet4/2024-12/Set2/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2024-12_Set3",
+    "level": "CET4",
+    "date": "2024-12",
+    "set": "Set3",
+    "audio_path": "/data/cet4/2024-12/Set3/audio.mp3",
+    "questions_path": "/data/cet4/2024-12/Set3/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2025-06_Set1",
+    "level": "CET4",
+    "date": "2025-06",
+    "set": "Set1",
+    "audio_path": "/data/cet4/2025-06/Set1/audio.mp3",
+    "questions_path": "/data/cet4/2025-06/Set1/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2025-06_Set2",
+    "level": "CET4",
+    "date": "2025-06",
+    "set": "Set2",
+    "audio_path": "/data/cet4/2025-06/Set2/audio.mp3",
+    "questions_path": "/data/cet4/2025-06/Set2/questions.json",
+    "status": "full"
+  },
+  {
+    "id": "cet4_2025-06_Set3",
+    "level": "CET4",
+    "date": "2025-06",
+    "set": "Set3",
+    "audio_path": "/data/cet4/2025-06/Set3/audio.mp3",
+    "questions_path": "/data/cet4/2025-06/Set3/questions.json",
+    "status": "full"
+  }
+]

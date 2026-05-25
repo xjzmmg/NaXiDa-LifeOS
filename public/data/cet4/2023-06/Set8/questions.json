@@ -1,0 +1,153 @@
+{
+  "wordFilling": {
+    "id": 801,
+    "type": "wordFilling",
+    "passage": "Social media has fundamentally changed the way people communicate and share information. Platforms like WeChat, Weibo, and Douyin allow users to stay ___26___ with friends and family, discover news in real time, and express their opinions on a global scale. However, this unprecedented connectivity comes with significant ___27___ . One major concern is the spread of misinformation. False stories can travel faster and further than the truth, sometimes causing real-world harm. Research has shown that misinformation on social media is more likely to be ___28___ than accurate information, simply because shocking or emotional content generates more engagement. Another issue is the impact on mental health. Studies have found a strong link between heavy social media use and anxiety, depression, and low self-esteem, particularly among teenagers. The constant comparison with others' curated lives can create feelings of ___29___ and inadequacy. Experts recommend that users develop a more ___30___ approach to social media, setting boundaries and being mindful of the time spent online. Rather than passively scrolling through feeds, users should actively seek out diverse perspectives and engage in ___31___ discussions. Some countries have introduced legislation to hold social media companies ___32___ for the content on their platforms, arguing that these companies have a public responsibility to prevent the spread of harmful content. Ultimately, the responsibility falls on both platforms and users to create a healthier online environment. Users must learn to ___33___ the information they encounter, while platforms need to invest in better tools for detecting and removing false content. A balanced approach is essential — social media offers tremendous benefits, but only if we use it ___34___ and thoughtfully. As we spend more of our lives in digital spaces, it is ___35___ that we treat our online behavior with the same care as our offline interactions.",
+    "wordBank": [
+      "A. connected",
+      "B. risks",
+      "C. shared",
+      "C. shared",
+      "D. critically",
+      "E. consequences",
+      "F. responsible",
+      "G. connected",
+      "H. critically",
+      "I. responsible",
+      "J. wisely",
+      "K. likely",
+      "L. likely",
+      "M. validated",
+      "N. inadequacy",
+      "O. inadequacy"
+    ],
+    "blanks": [
+      {
+        "position": 1,
+        "answer": "A"
+      },
+      {
+        "position": 2,
+        "answer": "B"
+      },
+      {
+        "position": 3,
+        "answer": "C"
+      },
+      {
+        "position": 4,
+        "answer": "N"
+      },
+      {
+        "position": 5,
+        "answer": "D"
+      },
+      {
+        "position": 6,
+        "answer": "H"
+      },
+      {
+        "position": 7,
+        "answer": "F"
+      },
+      {
+        "position": 8,
+        "answer": "I"
+      },
+      {
+        "position": 9,
+        "answer": "J"
+      },
+      {
+        "position": 10,
+        "answer": "K"
+      }
+    ]
+  },
+  "paragraphMatching": {
+    "id": 802,
+    "type": "paragraphMatching",
+    "passage": "A. The concept of a circular economy represents a fundamental shift from the traditional \"take-make-dispose\" model of production and consumption. In a circular economy, products are designed to last, to be repaired, and at the end of their life, to be recycled back into new products or materials. This approach minimizes waste and reduces the demand for raw materials, helping to address both environmental and economic challenges.\nB. Sweden has become one of the world's leading examples of circular economy success. The country recycles approximately 99 percent of all household waste, with less than one percent ending up in landfills. The government's ambitious goal is to become entirely fossil-fuel-free by 2040. Sweden's success is attributed to a combination of strong government policies, public education, and innovative waste management technologies.\nC. Fast fashion is one of the most wasteful industries in the world. The average garment is worn only seven times before being discarded. In the United Kingdom alone, over 300,000 tonnes of clothing end up in landfills each year. Recognizing this problem, some fashion brands have started offering clothing rental services, encouraging consumers to view fashion as a service rather than a product.\nD. The electronics industry also faces significant sustainability challenges. Electronic waste, or e-waste, is the fastest-growing category of waste in the world. A single smartphone contains over 60 different elements, many of which are rare and difficult to mine. Companies like Apple have introduced recycling programs that disassemble old devices and recover valuable materials for use in new products.\nE. Circular business models are emerging across a wide range of industries. Product-as-a-service models, where customers pay for the use of a product rather than owning it outright, encourage manufacturers to design products that are durable and easy to maintain. This alignment of economic incentives with environmental goals is seen as one of the most promising paths toward a truly circular economy.\nF. Despite the progress being made, experts caution that a transition to a circular economy requires systemic change at every level of society. Governments must create supportive regulatory frameworks, businesses must redesign their products and supply chains, and consumers must change their purchasing habits and expectations. While the challenges are considerable, the potential rewards — in terms of reduced environmental impact and new economic opportunities — are substantial.",
+    "sentences": [
+      {
+        "text": "36. A circular economy aims to eliminate waste by reusing and recycling materials.",
+        "answer": "A"
+      },
+      {
+        "text": "37. Sweden's high recycling rate is the result of government action and technological innovation.",
+        "answer": "B"
+      },
+      {
+        "text": "38. Some clothing brands are now offering rental services as an alternative to ownership.",
+        "answer": "C"
+      },
+      {
+        "text": "39. Companies are recovering precious materials from discarded electronics.",
+        "answer": "D"
+      },
+      {
+        "text": "40. Shifting to a circular economy requires coordinated efforts from all sectors of society.",
+        "answer": "F"
+      }
+    ]
+  },
+  "readingComprehension": {
+    "id": 803,
+    "type": "readingComprehension",
+    "article": "In cities around the world, a quiet revolution is taking place on the streets. Bicycle ridership has increased dramatically over the past decade, driven by concerns about climate change, traffic congestion, and public health. Cities that were once dominated by cars are now building extensive networks of bike lanes and bike-sharing programs.\nThe benefits of cycling extend far beyond individual health. When people cycle instead of drive, they reduce carbon emissions and ease traffic congestion. A single car can be replaced by a bicycle for trips of under five kilometers, which account for a large percentage of all urban journeys. Cycling also promotes social interaction, as cyclists are more likely to stop and talk to their neighbors than drivers are.\nHowever, the growth of cycling has not been without challenges. In many cities, cyclists share the roads with fast-moving traffic, putting them at greater risk of accidents. Studies show that cyclists in cities without protected bike lanes are significantly more likely to be injured than those in cities with well-designed cycling infrastructure. This has led to calls for greater investment in separated bike lanes that physically separate cyclists from motor vehicles.\nPublic bike-sharing programs have been one of the most successful innovations in urban transportation. These programs allow users to pick up a bike at one station and return it at another, eliminating the need for ownership. In cities like Paris and Hangzhou, bike-sharing has become an integral part of the public transit ecosystem, complementing buses and subways.",
+    "questions": [
+      {
+        "question": "41. What has driven the increase in bicycle ridership in recent years?",
+        "options": [
+          "A. Lower bicycle prices.",
+          "B. Climate concerns and traffic problems.",
+          "C. Government bans on cars.",
+          "D. New bicycle technologies."
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "42. What challenge do cyclists face in many cities?",
+        "options": [
+          "A. Lack of bike-sharing stations.",
+          "B. Sharing roads with fast traffic.",
+          "C. High costs of bicycles.",
+          "D. Insufficient bicycle supply."
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "43. What does the passage say about bike-sharing programs?",
+        "options": [
+          "A. They have been largely unsuccessful.",
+          "B. They have become a key part of urban transport.",
+          "C. They have replaced all other forms of transport.",
+          "D. They are only available in small cities."
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "44. What is the main idea of the passage?",
+        "options": [
+          "A. Cycling is the best form of urban transport.",
+          "B. Urban cycling is growing but faces significant challenges.",
+          "C. Cars should be banned from all cities.",
+          "D. Bike-sharing is more popular than car ownership."
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "translation": {
+    "id": 804,
+    "type": "translation",
+    "chinese": "随着全球气候变化日益严峻，各国政府正在采取措施减少碳排放。中国承诺在2030年前实现碳达峰，并在2060年前实现碳中和。为了实现这些目标，我们需要发展清洁能源、提高能源效率，并改变我们的生活方式。每个人都可以为应对气候变化做出贡献，比如选择公共交通工具、减少一次性塑料的使用、以及节约用电。",
+    "reference": "As global climate change becomes increasingly severe, governments around the world are taking measures to reduce carbon emissions. China has pledged to peak carbon emissions before 2030 and achieve carbon neutrality before 2060. To achieve these goals, we need to develop clean energy, improve energy efficiency, and change our way of life. Everyone can contribute to addressing climate change by choosing public transportation, reducing the use of single-use plastics, and conserving electricity."
+  },
+  "writing": {
+    "id": 805,
+    "type": "writing",
+    "topic": "For this part, you are allowed 30 minutes to write a composition on the topic: The Use of Electric Vehicles in China. You should write at least 120 words but no more than 180 words.",
+    "tips": "You should illustrate your point with specific reasons and examples. Write your composition on the Answer Sheet."
+  }
+}

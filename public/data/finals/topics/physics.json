@@ -1,0 +1,11 @@
+{
+  "id": "physics",
+  "subject": "物理学",
+  "label": "物理学",
+  "cards": [
+    { "id": "phy_1", "question": "牛顿第二定律的公式？", "answer": "F = ma (力 = 质量 × 加速度)" },
+    { "id": "phy_2", "question": "动量守恒定律的条件？", "answer": "系统所受合外力为零。" },
+    { "id": "phy_3", "question": "动能定理的表达式？", "answer": "W = ΔEk (合外力做的功等于动能的变化量)" },
+    { "id": "phy_4", "question": "万有引力常数 G 约为？", "answer": "6.67 × 10^-11 N·m²/kg²" }
+  ]
+}

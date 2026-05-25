@@ -1,0 +1,582 @@
+{
+  "writing": {
+    "id": 1,
+    "type": "writing",
+    "topic": "Suppose the university newspaper is inviting submissions from the students for its coming edition on how to enrich students' knowledge of traditional Chinese culture. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "tips": "作文"
+  },
+  "wordFilling": {
+    "id": 2,
+    "type": "wordFilling",
+    "passage": "Super realistic masks are made from flexible materials such as silicone and are designed to imitate real human faces down to every last detail. In a study, researchers asked participants to look at pairs of photographs and decide which showed a ___26___ face and which showed a person wearing a mask. Surprisingly, participants made the wrong call in one-in-five cases. The 20% error rate ___27___ in the study likely underestimates the extent to which people would struggle to tell an ___28___ face from the real thing outside of the lab.\n\nThe researchers collected data from participants from both the UK and Japan to ___29___ any differences according to race. When trial participants were asked to choose between photographs of faces of a different race from theirs, response times were slower and selections were 5% less ___30___.\n\nThere are now dozens of criminal cases in which offenders have ___31___ themselves off as people of a different age, race or gender. In one recent case, an international gang used an ___32___ realistic mask to pose as a French minister, ___33___ business executives out of millions of pounds.\n\nDr. Jet Sanders said: 'Failure to detect synthetic faces may have important implications for security and crime prevention as super realistic masks may ___34___ the key characteristics of a person's appearance to be ___35___ identified.'",
+    "wordBank": [
+      "accurate",
+      "allow",
+      "artificial",
+      "cheating",
+      "deserted",
+      "establish",
+      "extremely",
+      "immediately",
+      "incorrectly",
+      "normal",
+      "observed",
+      "passed",
+      "reminding",
+      "reparable",
+      "resolve"
+    ],
+    "blanks": [
+      {
+        "position": 1,
+        "answer": "J"
+      },
+      {
+        "position": 2,
+        "answer": "K"
+      },
+      {
+        "position": 3,
+        "answer": "C"
+      },
+      {
+        "position": 4,
+        "answer": "F"
+      },
+      {
+        "position": 5,
+        "answer": "A"
+      },
+      {
+        "position": 6,
+        "answer": "L"
+      },
+      {
+        "position": 7,
+        "answer": "G"
+      },
+      {
+        "position": 8,
+        "answer": "D"
+      },
+      {
+        "position": 9,
+        "answer": "B"
+      },
+      {
+        "position": 10,
+        "answer": "I"
+      }
+    ]
+  },
+  "paragraphMatching": {
+    "id": 3,
+    "type": "paragraphMatching",
+    "passage": "Stop thinking and start doing\nA) Most people have a dream. Trying to set achievable goals can be extremely challenging.\nB) It can be easy to assume that the gap between where you are and where you want to be is caused by a lack of knowledge.\nC) New knowledge does not necessarily drive new results.\nD) It comes down to the difference between learning and practicing.\nE) Learning and practicing may seem similar, but can have profoundly different results.\nF) Passive learning creates knowledge. Active practice creates skill.\nG) We often claim we are preparing or researching, but we are merely spinning our wheels.\nH) Practice is learning, but learning is not practice.\nI) Practice is the only way to make a meaningful contribution.\nJ) Practice focuses your energy on the process. Your life is a result of habits practiced each day.\nK) Learning by itself does not lead to progress. Stop thinking and start doing.",
+    "sentences": [
+      {
+        "text": "36. Acquisition of new knowledge may not guarantee the progress that you aim to make.",
+        "answer": "C"
+      },
+      {
+        "text": "37. Your current situation in life is built on the beliefs and habits you have been practicing daily.",
+        "answer": "J"
+      },
+      {
+        "text": "38. Knowing the best way to learn a foreign language will not enable you to speak it without actual practice.",
+        "answer": "F"
+      },
+      {
+        "text": "39. People may find it demanding to create a goal which will take a long time to achieve.",
+        "answer": "A"
+      },
+      {
+        "text": "40. Learning and practicing seem to be very much alike, but the two processes can lead to quite different outcomes.",
+        "answer": "E"
+      },
+      {
+        "text": "41. Absorbing new information is helpful in making better decisions prior to action.",
+        "answer": "K"
+      },
+      {
+        "text": "42. Sometimes we may feel like we are making progress by doing research, but actually we are staying at the starting point.",
+        "answer": "G"
+      },
+      {
+        "text": "43. We are inclined to think that a lack of knowledge prevents us from advancing.",
+        "answer": "B"
+      },
+      {
+        "text": "44. Learning can benefit you, but only practice can turn knowledge into meaningful contributions.",
+        "answer": "I"
+      },
+      {
+        "text": "45. Practice involves repeating a process intentionally to attain a particular objective.",
+        "answer": "D"
+      }
+    ]
+  },
+  "readingComprehension": [
+    {
+      "id": 4,
+      "type": "readingComprehension",
+      "article": "Research in human-vehicle interaction has shown even systems designed to automate driving are far from being error-proof. A recent study tackles the issue of over-trusting drivers from a legal viewpoint.\n\nOne solution suggested involves requiring buyers to sign end-user license agreements (EULAs). But 91 percent of people agree to them without reading.\n\n'Warning fatigue' is also a concern. A driver annoyed after receiving continuous warnings could decide to just ignore the message.\n\nDriver training for self-driving vehicles can help ensure that drivers fully understand system capabilities and limitations.",
+      "questions": [
+        {
+          "question": "46. What do we learn from research in human-vehicle interaction?",
+          "options": [
+            "A. Automatic driving systems are by no means immune to errors.",
+            "B. Driverless vehicles are likely to be misused by some people.",
+            "C. Self-driving car manufacturers are not aware of the legal matters involved.",
+            "D. There is a long way to go before humans can interact with driverless vehicles."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "47. What is the problem with requiring buyers to sign end-user license agreements?",
+          "options": [
+            "A. End users find the terms complex to interpret.",
+            "B. Most end users sign them without bothering to read the terms.",
+            "C. Many people are often confused by the wording.",
+            "D. Most end users do not understand the terms after reading them."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "48. What would drivers do when they suffer from 'warning fatigue'?",
+          "options": [
+            "A. Waste no time keeping the car moving.",
+            "B. Rest a while to avoid fatigue driving.",
+            "C. Take no action despite repeated warnings.",
+            "D. Take note of the message though fatigued."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "49. What does the author think of continuing to ask buyers to sign end-user license agreements?",
+          "options": [
+            "A. It will probably not guarantee the safety of drivers.",
+            "B. It likely won't ensure the system functions properly.",
+            "C. It likely won't protect automakers against accusations of cheating.",
+            "D. It will probably not provide manufacturers adequate legal protection."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "50. What should be done to help drivers fully understand system capabilities?",
+          "options": [
+            "A. Training them to be experts in vehicle automation.",
+            "B. Familiarizing them with the systems through training.",
+            "C. Broadening their knowledge of accident prevention.",
+            "D. Facilitating access to information provided by the seller."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "readingComprehension",
+      "article": "Protein-enriched products are everywhere. But contrary to all the publicity that everyone needs more protein, most Americans get twice as much as they need.\n\nMany of us are buying into a myth of protein deficiency created by food companies.\n\nPhysicians in the U.S. have never examined a patient with protein deficiency simply because by eating an adequate number of daily calories we are also getting enough protein.\n\nWhile fats and sugar have taken the beating over a century, protein has remained our favorite. High-protein diets could aid in weight loss.\n\nWhen we replace meals with a protein bar or drink, we risk missing out on the rich sources of antioxidants, vitamins and many other benefits of real food.",
+      "questions": [
+        {
+          "question": "51. What do we learn about publicity over protein in America?",
+          "options": [
+            "A. It has helped to create the myth of protein deficiency.",
+            "B. It has helped Americans in search of protein-rich diets.",
+            "C. It has raised a lot of health concerns among the public.",
+            "D. It has been funded by food companies and health experts."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "52. Why have physicians never examined a patient with protein deficiency?",
+          "options": [
+            "A. Americans can purchase protein-rich foods everywhere.",
+            "B. Americans can absorb the recommended number of calories.",
+            "C. Americans get sufficient protein just by eating adequate foods daily.",
+            "D. Americans rely on food supplements to prevent protein deficiency."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "53. What should people consider in deciding preferable protein intake?",
+          "options": [
+            "A. How healthy they are and what food they eat.",
+            "B. How old they are and what activities they do.",
+            "C. How much protein they consume and their body weight.",
+            "D. How serious their protein deficiency is."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "54. What foods have been largely out of favor for more than a century?",
+          "options": [
+            "A. Sugar-free snacks.",
+            "B. Protein-rich foods.",
+            "C. Both red and white meats.",
+            "D. Sugary and fatty foods."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "55. What does the author imply people should do to keep healthy?",
+          "options": [
+            "A. Enjoy natural food.",
+            "B. Eat vegetarian diets.",
+            "C. Consume enough protein daily.",
+            "D. Replace meals with protein bars."
+          ],
+          "answer": "A"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "id": 6,
+    "type": "translation",
+    "chinese": "中国政府十分重视环境保护。近年来，中国在减少空气、水和土壤污染上取得了显著成效。为了不断改善人们的生活环境，中国采取了一系列有效措施，包括大力发展清洁能源，改善公共交通，推广共享单车，实施垃圾分类。通过这些措施，中国的城市和农村正在绿起来、美起来。中国还积极参与国际合作，为全球环境保护做出了重要贡献。",
+    "reference": "The Chinese government attaches great importance to environmental protection. In recent years, China has achieved remarkable results in reducing air, water and soil pollution. To continuously improve people's living environment, China has taken a series of effective measures, including vigorously developing clean energy, improving public transportation, promoting shared bikes and implementing garbage sorting. Through these measures, cities and rural areas in China are becoming greener and more beautiful. China is also actively involved in international cooperation and has made important contributions to global environmental protection."
+  },
+  "listening": [
+    {
+      "id": "news_1",
+      "section": "News Report 1",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "A. They will see a 27% higher price to buy natural gas\nB. They will have insufficient heating oil to keep warm.\nC. They will have a costly bill to pay to heat their homes.\nD. They will experience the coldest winter in four decades.",
+          "options": [
+            "A. They will see a 27% higher price to buy natural gas",
+            "B. They will have insufficient heating oil to keep warm.",
+            "C. They will have a costly bill to pay to heat their homes.",
+            "D. They will experience the coldest winter in four decades."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q2",
+          "question": "A. Provided additional funding to Low Income Home Energy Assistance Program.\nB. Assured U.S. citizens of an increase in energy supplies by the end of this year.\nC. Predicted a 10% jump in heating bills for most U.S. households this winter.\nD. Decided on this year's energy assistance package of $8 billion in total.",
+          "options": [
+            "A. Provided additional funding to Low Income Home Energy Assistance Program.",
+            "B. Assured U.S. citizens of an increase in energy supplies by the end of this year.",
+            "C. Predicted a 10% jump in heating bills for most U.S. households this winter.",
+            "D. Decided on this year's energy assistance package of $8 billion in total."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "news_2",
+      "section": "News Report 2",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q3",
+          "question": "A. They care less about their diet now than before.\nB. They may lack adequate knowledge of healthy food.\nC. They may hold too optimistic a view about their diet.\nD. They pay insufficient attention to their choice of food.",
+          "options": [
+            "A. They care less about their diet now than before.",
+            "B. They may lack adequate knowledge of healthy food.",
+            "C. They may hold too optimistic a view about their diet.",
+            "D. They pay insufficient attention to their choice of food."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q4",
+          "question": "A. Those who finished 24-hour food questionnaires.\nB. Those who fully understood the rating scale.\nC. Those who cared about food quality.\nD. Those who rated their diet as poor.",
+          "options": [
+            "A. Those who finished 24-hour food questionnaires.",
+            "B. Those who fully understood the rating scale.",
+            "C. Those who cared about food quality.",
+            "D. Those who rated their diet as poor."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "news_3",
+      "section": "News Report 3",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q5",
+          "question": "A. They experienced a heartbreaking moment.\nB. They gathered together to rescue an elephant.\nC. They heard a noise from the bottom of a well.\nD. They found an elephant wandering around a well.",
+          "options": [
+            "A. They experienced a heartbreaking moment.",
+            "B. They gathered together to rescue an elephant.",
+            "C. They heard a noise from the bottom of a well.",
+            "D. They found an elephant wandering around a well."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q6",
+          "question": "A. To borrow their crane.\nB. To ask them for help.\nC. To report the strange noise.\nD. To get food for the elephant.",
+          "options": [
+            "A. To borrow their crane.",
+            "B. To ask them for help.",
+            "C. To report the strange noise.",
+            "D. To get food for the elephant."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q7",
+          "question": "A. The elephant was able to return to the jungle.\nB. The army officers were examined for injuries.\nC. The army officers were rewarded for their rescue efforts.\nD. The elephant was given medical treatment for many days.",
+          "options": [
+            "A. The elephant was able to return to the jungle.",
+            "B. The army officers were examined for injuries.",
+            "C. The army officers were rewarded for their rescue efforts.",
+            "D. The elephant was given medical treatment for many days."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "conversation_1",
+      "section": "Long Conversation 1",
+      "type": "long_conversation",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q8",
+          "question": "A. He found it had caused him much inconvenience.\nB. It led him to spend more money than necessary.\nC. It was much less secure than paying with cash.\nD. He wanted to be less dependent on his phone.",
+          "options": [
+            "A. He found it had caused him much inconvenience.",
+            "B. It led him to spend more money than necessary.",
+            "C. It was much less secure than paying with cash.",
+            "D. He wanted to be less dependent on his phone."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q9",
+          "question": "A. Living beyond her means.\nB. Lack of budgeting strategies.\nC. Fashion addiction.\nD. Impulse purchasing.",
+          "options": [
+            "A. Living beyond her means.",
+            "B. Lack of budgeting strategies.",
+            "C. Fashion addiction.",
+            "D. Impulse purchasing."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q10",
+          "question": "A. Eat healthier food with less money.\nB. Order food like burgers and chips.\nC. Avoid getting addicted to junk food.\nD. Pay either in cash or with his phone.",
+          "options": [
+            "A. Eat healthier food with less money.",
+            "B. Order food like burgers and chips.",
+            "C. Avoid getting addicted to junk food.",
+            "D. Pay either in cash or with his phone."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q11",
+          "question": "A. Making a shopping list.\nB. Sticking to his budget.\nC. Withdrawing cash only once a month.\nD. Thinking twice before buying something.",
+          "options": [
+            "A. Making a shopping list.",
+            "B. Sticking to his budget.",
+            "C. Withdrawing cash only once a month.",
+            "D. Thinking twice before buying something."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "conversation_2",
+      "section": "Long Conversation 2",
+      "type": "long_conversation",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q12",
+          "question": "A. He does not enjoy any ball games.\nB. He has to prepare for the future.\nC. He has breathing problems.\nD. He is not up to anything challenging.",
+          "options": [
+            "A. He does not enjoy any ball games.",
+            "B. He has to prepare for the future.",
+            "C. He has breathing problems.",
+            "D. He is not up to anything challenging."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q13",
+          "question": "A. Soccer.\nB. Badminton.\nC. Volleyball.\nD. Basketball.",
+          "options": [
+            "A. Soccer.",
+            "B. Badminton.",
+            "C. Volleyball.",
+            "D. Basketball."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q14",
+          "question": "A. The possibilities of joining the school sports team.\nB. The opportunities of winning some championships.\nC. The chances of getting an athletic scholarship later on.\nD. The odds of becoming a professional sportsman someday.",
+          "options": [
+            "A. The possibilities of joining the school sports team.",
+            "B. The opportunities of winning some championships.",
+            "C. The chances of getting an athletic scholarship later on.",
+            "D. The odds of becoming a professional sportsman someday."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q15",
+          "question": "A. It differs entirely from indoor volleyball.\nB. It appeals to both schoolgirls and schoolboys.\nC. It is less popular than indoor sports in the country.\nD. It is completely different from other outdoor games.",
+          "options": [
+            "A. It differs entirely from indoor volleyball.",
+            "B. It appeals to both schoolgirls and schoolboys.",
+            "C. It is less popular than indoor sports in the country.",
+            "D. It is completely different from other outdoor games."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "passage_1",
+      "section": "Passage 1",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q16",
+          "question": "A. It usually requires years of preparations.\nB. It does a lot of harm to the environment.\nC. It often burns over three hundred tonnes of refined fuel.\nD. It proves to be the most complicated stage of space missions.",
+          "options": [
+            "A. It usually requires years of preparations.",
+            "B. It does a lot of harm to the environment.",
+            "C. It often burns over three hundred tonnes of refined fuel.",
+            "D. It proves to be the most complicated stage of space missions."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q17",
+          "question": "A. They are burnt up in outer space.\nB. They are guided back to Earth.\nC. They are reused up to 100 times.\nD. They are treated as expendable.",
+          "options": [
+            "A. They are burnt up in outer space.",
+            "B. They are guided back to Earth.",
+            "C. They are reused up to 100 times.",
+            "D. They are treated as expendable."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q18",
+          "question": "A. New technologies for bringing back space vehicles for recycling.\nB. The technology for meeting the needs of commercial space travel.\nC. Many of the technologies to limit the impact of space travel on Earth.\nD. The technology for effectively protecting ozone from being destroyed.",
+          "options": [
+            "A. New technologies for bringing back space vehicles for recycling.",
+            "B. The technology for meeting the needs of commercial space travel.",
+            "C. Many of the technologies to limit the impact of space travel on Earth.",
+            "D. The technology for effectively protecting ozone from being destroyed."
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "passage_2",
+      "section": "Passage 2",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q19",
+          "question": "A. It can help unskilled readers feel more secure.\nB. It can encourage reluctant readers to read aloud.\nC. It can strengthen children's confidence in others.\nD. It can boost children's interest in communication.",
+          "options": [
+            "A. It can help unskilled readers feel more secure.",
+            "B. It can encourage reluctant readers to read aloud.",
+            "C. It can strengthen children's confidence in others.",
+            "D. It can boost children's interest in communication."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q20",
+          "question": "A. By motivating children to find out about their favourite pets.\nB. By taking children to the library to borrow books on animals.\nC. By allowing children to surf the internet about pets by themselves.\nD. By showing children how to acquire knowledge about healthy pets.",
+          "options": [
+            "A. By motivating children to find out about their favourite pets.",
+            "B. By taking children to the library to borrow books on animals.",
+            "C. By allowing children to surf the internet about pets by themselves.",
+            "D. By showing children how to acquire knowledge about healthy pets."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q21",
+          "question": "A. By learning that raising pets can do much good.\nB. By watching how healthy pets are brought up.\nC. By hearing about their peers' passion for pets.\nD. By visiting friends who have household pets.",
+          "options": [
+            "A. By learning that raising pets can do much good.",
+            "B. By watching how healthy pets are brought up.",
+            "C. By hearing about their peers' passion for pets.",
+            "D. By visiting friends who have household pets."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "passage_3",
+      "section": "Passage 3",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q22",
+          "question": "A. Send would-be students a packet of information.\nB. Update regularly all information on their websites.\nC. Inform prospective students of their yearly enrollment.\nD. Answer questions raised by applicants and their parents.",
+          "options": [
+            "A. Send would-be students a packet of information.",
+            "B. Update regularly all information on their websites.",
+            "C. Inform prospective students of their yearly enrollment.",
+            "D. Answer questions raised by applicants and their parents."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q23",
+          "question": "A. Oversee private institutions directly.\nB. Follow other states' example.\nC. Supervise all schools consistently.\nD. Regulate public institutions by law.",
+          "options": [
+            "A. Oversee private institutions directly.",
+            "B. Follow other states' example.",
+            "C. Supervise all schools consistently.",
+            "D. Regulate public institutions by law."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q24",
+          "question": "A. They are resourceful.\nB. They are competitive.\nC. They provide the best opportunity to realize one's dream.\nD. They appeal most to students from other states in the U.S.",
+          "options": [
+            "A. They are resourceful.",
+            "B. They are competitive.",
+            "C. They provide the best opportunity to realize one's dream.",
+            "D. They appeal most to students from other states in the U.S."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q25",
+          "question": "A. Some students waste much time surfing the net.\nB. Students may need to visit too many websites.\nC. Students have to search for the information.\nD. Some students may lack adequate access.",
+          "options": [
+            "A. Some students waste much time surfing the net.",
+            "B. Students may need to visit too many websites.",
+            "C. Students have to search for the information.",
+            "D. Some students may lack adequate access."
+          ],
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

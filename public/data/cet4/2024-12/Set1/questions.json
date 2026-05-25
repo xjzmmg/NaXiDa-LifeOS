@@ -1,0 +1,582 @@
+{
+  "writing": {
+    "id": 1,
+    "type": "writing",
+    "topic": "Suppose the business school of your university is conducting a survey to collect students' opinions on the express delivery service industry in China. You are to write a response about its recent development and its impact on people's lives. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "tips": "作文"
+  },
+  "wordFilling": {
+    "id": 2,
+    "type": "wordFilling",
+    "passage": "When Toni Morrison died in 2019, the world lost one of its most influential authors. But Morrison was not an early success. Her first novel was not published until she was 39, and her last appeared when she was 84. And Morrison was not ___26___ in this regard. Numerous writers produce masterpieces well into their 70s and beyond. Such ___27___ accomplishments highlight an important point. Our capacity to speak, write and learn new vocabulary does not seem to ___28___ with age. Our eyesight may dim and our recall may weaken, but, by comparison, our ability to produce and to ___29___ language is well preserved into older adulthood.\n\nIndeed, the latest research that has emerged on language and aging shows that language mastery is a ___30___ that we begin as infants and continue on for the rest of our lives. Some aspects of our language abilities, such as our knowledge of word meanings, ___31___ improve during middle and late adulthood. One study, for example, found that adults over sixty had an average vocabulary size of over 21,000 words. The researchers also studied a ___32___ of college students and found that their average vocabulary contained ___33___ 16,000 words. In another study, older adults, with an average age of 75, ___34___ better than participants in their youth or middle years on tasks that required them to determine the meaning of words. Thus, language seems to be a skill that, contrary to what many might ___35___, does not weaken with age.",
+    "wordBank": [
+      "actually",
+      "approximately",
+      "assume",
+      "component",
+      "comprehend",
+      "deteriorate",
+      "equivalent",
+      "journey",
+      "literary",
+      "performed",
+      "rarely",
+      "sample",
+      "undermined",
+      "unique",
+      "unit"
+    ],
+    "blanks": [
+      {
+        "position": 1,
+        "answer": "N"
+      },
+      {
+        "position": 2,
+        "answer": "I"
+      },
+      {
+        "position": 3,
+        "answer": "F"
+      },
+      {
+        "position": 4,
+        "answer": "E"
+      },
+      {
+        "position": 5,
+        "answer": "H"
+      },
+      {
+        "position": 6,
+        "answer": "A"
+      },
+      {
+        "position": 7,
+        "answer": "L"
+      },
+      {
+        "position": 8,
+        "answer": "B"
+      },
+      {
+        "position": 9,
+        "answer": "J"
+      },
+      {
+        "position": 10,
+        "answer": "C"
+      }
+    ]
+  },
+  "paragraphMatching": {
+    "id": 3,
+    "type": "paragraphMatching",
+    "passage": "If we care about plastic waste, why won't we stop drinking bottled water?\nA) For all the innovation and choice that define the food and drink industries, if you want to make money, you could do a lot worse than fill a bottle with water and sell it. A litre of tap water costs less than half a penny. A litre of bottled water can cost well over a pound.\nB) Yet the bottled water market is livelier than ever. It defies our increasing awareness of the harm plastics do to the environment. Sales in the UK were worth a record 558.4 million this past year.\nC) Environmental campaigners are struggling to understand why nations blessed with clean tap water grow only fonder of the bottle. Plastic water bottles require oceans of fossil fuels to make and ship.\nD) Moves against various plastics have gathered pace.\nE) Hope is not entirely out of reach. The rate of growth has begun to ease.\nF) But even if large numbers of people are quitting bottled water, others are taking it up. Health awareness has boosted its desirability.\nG) So the plastic tide only creeps higher. San Francisco has banned them from city property and events.\nH) Water bottlers don't support bans. They raise concerns about health rather than profit margins.\nI) Before plastic and the marketing, fountains were an urban fixture.\nJ) Even if sales are growing slowly, the industry is racing to adapt.\nK) PepsiCo is facing challenges on health and environmental fronts.\nL) Clever marketing can beat reason.",
+    "sentences": [
+      {
+        "text": "36. Judging from the slowing rate of sales growth, there is still hope to combat bottled water.",
+        "answer": "E"
+      },
+      {
+        "text": "37. Bottled water manufacturers base their arguments against bans of plastic bottles on health concerns rather than on profits.",
+        "answer": "H"
+      },
+      {
+        "text": "38. Sales of bottled water in Britain hit a record high last year even though people are increasingly aware that plastics are environmentally unfriendly.",
+        "answer": "B"
+      },
+      {
+        "text": "39. It often happens that people can lack reason when faced with skillful marketing.",
+        "answer": "L"
+      },
+      {
+        "text": "40. One city on the west coast of America has banned single-use bottles from its property and events.",
+        "answer": "G"
+      },
+      {
+        "text": "41. Manufacturing and shipping of plastic water bottles consume a tremendous amount of fossil fuels.",
+        "answer": "C"
+      },
+      {
+        "text": "42. One large beverage company has adapted its operations when confronted with challenges from health and environmental advocates.",
+        "answer": "K"
+      },
+      {
+        "text": "43. Bottled water is considerably more expensive than tap water.",
+        "answer": "A"
+      },
+      {
+        "text": "44. Fountains could be seen in cities before bottled water became popular.",
+        "answer": "I"
+      },
+      {
+        "text": "45. More people have taken to bottled water because of their health awareness.",
+        "answer": "F"
+      }
+    ]
+  },
+  "readingComprehension": [
+    {
+      "id": 4,
+      "type": "readingComprehension",
+      "article": "The weakening of the human connection to nature might be good for economic growth but is bad for people. A tipping point was reached in 2020 when human-made materials were found to weigh more than all life on Earth.\n\nYet slipping from popular culture is the wonder and beauty of the natural world. For every three nature-related words in hit songs of the 1950s, there was only slightly more than one 50 years later.\n\nPart of remedying this social disease would be for parliament to pass a 'right to grow' law.\n\nVegetable planting has a respectable tradition. In April 1649, locals responded to high prices and food shortages by cultivating vegetables on common land.\n\nPublicly accessible fruit and vegetable gardens connect what we eat to where it comes from, and help promote a sense of community.",
+      "questions": [
+        {
+          "question": "46. What does the author want to emphasise in the first paragraph?",
+          "options": [
+            "A. The year 2020 was a big turning point in human history.",
+            "B. Economic growth benefits people little in the long run.",
+            "C. It is unwise to weaken the human connection to nature.",
+            "D. It is harmful to mankind to use human-made materials."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "47. What did researchers find about popular culture?",
+          "options": [
+            "A. It is increasingly detached from the natural world.",
+            "B. It is filled with all kinds of video game characters.",
+            "C. It is especially appealing to the taste of teenagers.",
+            "D. It is still impacted by the hit songs of the 1950s."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "48. What does the author propose people do?",
+          "options": [
+            "A. Take measures to ensure sustainable food development.",
+            "B. Reconnect with nature through the right to grow.",
+            "C. Stand by the parliament in fighting social diseases.",
+            "D. Cover public spaces with fruit trees and vegetable plants."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "49. What do we learn from the passage about vegetable planting?",
+          "options": [
+            "A. It all started in 1649 in Southern England.",
+            "B. It is protected by US government regulations.",
+            "C. It has long been used to increase food supply and improve urban landscape.",
+            "D. It has been popularised worldwide with the increasing influence of social media."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "50. What can publicly accessible fruit and vegetable gardens do apart from their practical functions?",
+          "options": [
+            "A. Raise people's environmental awareness.",
+            "B. Add to the great variety of plant species.",
+            "C. Act as the first defence against natural disasters.",
+            "D. Enhance people's community spirit."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "readingComprehension",
+      "article": "Engineering in the U.S. has long been a male-dominated profession. In 1970, the percentage of women majoring in engineering was less than 1%. In 1979, that number was 9%. Today, only 21% of engineering majors are women.\n\n251 women engineers who graduated in the 1970s were surveyed. One said the greatest challenge was continuing to believe in herself when all the messages were that she would never be taken seriously or promoted at the same rate as men.\n\nA chemical engineer said: 'You have to prove yourself just because you are female. And you have to work twice as hard!'\n\nA civil engineer said: 'We are women engineers. People don't refer to a man as a man engineer.'\n\nYoung women engineers are more accepted today mostly because there are just more of them.",
+      "questions": [
+        {
+          "question": "51. What does the passage say about the engineering profession in the United States?",
+          "options": [
+            "A. It has seen a change in attitude towards women engineers since 1979.",
+            "B. It witnessed a significant increase in women engineers in the 1970s.",
+            "C. It has experienced the gradual weakening of male dominance.",
+            "D. It boasted the largest number of engineering majors in 2000."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "52. What does one survey taker say was her greatest challenge?",
+          "options": [
+            "A. Not to feel superior to less qualified male engineers.",
+            "B. Not to take seriously all the messages she was getting.",
+            "C. Not to think highly of her qualifications when promoted.",
+            "D. Not to lose self-confidence though constantly discouraged or unfairly treated."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "53. How do women engineers frequently feel according to the two civil engineers?",
+          "options": [
+            "A. Disqualified on many levels.",
+            "B. Excluded from the group.",
+            "C. Overworked by their organizations.",
+            "D. Looked down upon by male colleagues."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "54. What probably makes young women engineers more accepted nowadays?",
+          "options": [
+            "A. Their success in gaining an equal footing.",
+            "B. Their ability to balance work and family.",
+            "C. The change in their responsibilities.",
+            "D. The increase in their number."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "55. What can we conclude about many female engineers from the statement of a mechanical engineer?",
+          "options": [
+            "A. They take great pride in their chosen career.",
+            "B. They have reaped the benefits of being flexible.",
+            "C. They enjoy doing engineering to the best degree.",
+            "D. They have proved capable of doing almost anything."
+          ],
+          "answer": "A"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "id": 6,
+    "type": "translation",
+    "chinese": "近年来，中国新能源汽车产业发展迅速。目前，中国新能源汽车年产量已高达近千万辆，占全球市场份额超过60%，出口量不断创出新高。",
+    "reference": "In recent years, China's new energy vehicle industry has been developing rapidly. Currently, China's annual production has reached nearly 10 million units, accounting for over 60% of the global market share."
+  },
+  "listening": [
+    {
+      "id": "news_1",
+      "section": "News Report 1",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "A. She is the longest-serving bus driver in Fayetteville\nB. She has been driving a school bus ever since 2009.\nC. She has been living in Fayetteville for 25 years.\nD. She is making a special effort to be recognized.",
+          "options": [
+            "A. She is the longest-serving bus driver in Fayetteville",
+            "B. She has been driving a school bus ever since 2009.",
+            "C. She has been living in Fayetteville for 25 years.",
+            "D. She is making a special effort to be recognized."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q2",
+          "question": "A. The significance of the event to take place March 18\nB. The new proclamation issued early this week.\nC. The number of riders they serve in the city.\nD. The importance of their service to the city.",
+          "options": [
+            "A. The significance of the event to take place March 18",
+            "B. The new proclamation issued early this week.",
+            "C. The number of riders they serve in the city.",
+            "D. The importance of their service to the city."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "news_2",
+      "section": "News Report 2",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q3",
+          "question": "A. Budgeted $56.7 million for the coming school year.\nB. Requested to raise teachers' salaries by 3 percent.\nC. Kept raising funds for at least 8 budget cycles.\nD. Proposed a spending increase by 5.99 percent.",
+          "options": [
+            "A. Budgeted $56.7 million for the coming school year.",
+            "B. Requested to raise teachers' salaries by 3 percent.",
+            "C. Kept raising funds for at least 8 budget cycles.",
+            "D. Proposed a spending increase by 5.99 percent."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q4",
+          "question": "A. Reduction in federal and state funding.\nB. Firing of less qualified faculty members.\nC. Decrease in salaries for school administrators.\nD. Closing down of some less competitive schools.",
+          "options": [
+            "A. Reduction in federal and state funding.",
+            "B. Firing of less qualified faculty members.",
+            "C. Decrease in salaries for school administrators.",
+            "D. Closing down of some less competitive schools."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "news_3",
+      "section": "News Report 3",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q5",
+          "question": "A. They often take place in the Scottish highlands.\nB. Their loud claps can be confused with explosions.\nC. Their damage can be as serious as that of bombs.\nD. They usually happen in the middle of the night.",
+          "options": [
+            "A. They often take place in the Scottish highlands.",
+            "B. Their loud claps can be confused with explosions.",
+            "C. Their damage can be as serious as that of bombs.",
+            "D. They usually happen in the middle of the night."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q6",
+          "question": "A. They told them the military exercise was over.\nB. They promised to stop the construction work.\nC. They sent out a message to calm them down.\nD. They set off to inspect the site of the plane crash.",
+          "options": [
+            "A. They told them the military exercise was over.",
+            "B. They promised to stop the construction work.",
+            "C. They sent out a message to calm them down.",
+            "D. They set off to inspect the site of the plane crash."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q7",
+          "question": "A. Avoid driving.\nB. Take caution.\nC. Use rail service.\nD. Keep warm.",
+          "options": [
+            "A. Avoid driving.",
+            "B. Take caution.",
+            "C. Use rail service.",
+            "D. Keep warm."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "conversation_1",
+      "section": "Long Conversation 1",
+      "type": "long_conversation",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q8",
+          "question": "A. Why the man is so anxious to buy a new phone.\nB. How the man got into the habit of being wasteful.\nC. How the man could possibly afford a new phone.\nD. Why the man is so fond of using his credit card.",
+          "options": [
+            "A. Why the man is so anxious to buy a new phone.",
+            "B. How the man got into the habit of being wasteful.",
+            "C. How the man could possibly afford a new phone.",
+            "D. Why the man is so fond of using his credit card."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q9",
+          "question": "A. It is not in fashion any more.\nB. It goes out of order frequently.\nC. It lacks functions office work requires.\nD. It is not as fancy as his colleagues'.",
+          "options": [
+            "A. It is not in fashion any more.",
+            "B. It goes out of order frequently.",
+            "C. It lacks functions office work requires.",
+            "D. It is not as fancy as his colleagues'."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q10",
+          "question": "A. It allows him to borrow money without paying interest for six months.\nB. It is available to office workers who have a good enough credit score.\nC. It is a special offer to recent college graduates working in offices.\nD. It enables him to buy a new phone at a more favorable price.",
+          "options": [
+            "A. It allows him to borrow money without paying interest for six months.",
+            "B. It is available to office workers who have a good enough credit score.",
+            "C. It is a special offer to recent college graduates working in offices.",
+            "D. It enables him to buy a new phone at a more favorable price."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q11",
+          "question": "A. She regrets ignoring the woman's advice.\nB. She enjoys buying a lot of fancy things.\nC. She developed a habit of overspending.\nD. She borrowed money to pay her debt.",
+          "options": [
+            "A. She regrets ignoring the woman's advice.",
+            "B. She enjoys buying a lot of fancy things.",
+            "C. She developed a habit of overspending.",
+            "D. She borrowed money to pay her debt."
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "conversation_2",
+      "section": "Long Conversation 2",
+      "type": "long_conversation",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q12",
+          "question": "A. Home ownership and environmental protection.\nB. Audience participation in The Morning Show.\nC. Joint efforts to improve the local community.\nD. Blog writing and natural resources saving.",
+          "options": [
+            "A. Home ownership and environmental protection.",
+            "B. Audience participation in The Morning Show.",
+            "C. Joint efforts to improve the local community.",
+            "D. Blog writing and natural resources saving."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q13",
+          "question": "A. Not welcomed by most Americans.\nB. Not a realistic size for families.\nC. Only fit for families of four or less.\nD. Only suitable for renting to the poor.",
+          "options": [
+            "A. Not welcomed by most Americans.",
+            "B. Not a realistic size for families.",
+            "C. Only fit for families of four or less.",
+            "D. Only suitable for renting to the poor."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q14",
+          "question": "A. It isn't easy to realize.\nB. It will come true sooner or later.\nC. It should be changed.\nD. It doesn't appeal to average families.",
+          "options": [
+            "A. It isn't easy to realize.",
+            "B. It will come true sooner or later.",
+            "C. It should be changed.",
+            "D. It doesn't appeal to average families."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q15",
+          "question": "A. They are vital to reducing waste worldwide.\nB. They are a good choice for many people.\nC. They help to save up for larger houses.\nD. They help to lower housing prices.",
+          "options": [
+            "A. They are vital to reducing waste worldwide.",
+            "B. They are a good choice for many people.",
+            "C. They help to save up for larger houses.",
+            "D. They help to lower housing prices."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "passage_1",
+      "section": "Passage 1",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q16",
+          "question": "A. Grow up strong and healthy.\nB. Take care of their well-being.\nC. Beat challenges and take risks.\nD. Play outdoors and enjoy themselves.",
+          "options": [
+            "A. Grow up strong and healthy.",
+            "B. Take care of their well-being.",
+            "C. Beat challenges and take risks.",
+            "D. Play outdoors and enjoy themselves."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q17",
+          "question": "A. Prevent them from feeling lonely.\nB. Help them to conceal their frustration.\nC. Enable them to develop their motor skills.\nD. Reduce their stress and depression.",
+          "options": [
+            "A. Prevent them from feeling lonely.",
+            "B. Help them to conceal their frustration.",
+            "C. Enable them to develop their motor skills.",
+            "D. Reduce their stress and depression."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q18",
+          "question": "A. It begins early.\nB. It proves demanding.\nC. It lies in nature experiences.\nD. It calls for lifelong efforts.",
+          "options": [
+            "A. It begins early.",
+            "B. It proves demanding.",
+            "C. It lies in nature experiences.",
+            "D. It calls for lifelong efforts."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "passage_2",
+      "section": "Passage 2",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q19",
+          "question": "A. When their job search criteria are met fully.\nB. When companies embrace greater diversity.\nC. When they find job postings visually attractive.\nD. When companies share their information online.",
+          "options": [
+            "A. When their job search criteria are met fully.",
+            "B. When companies embrace greater diversity.",
+            "C. When they find job postings visually attractive.",
+            "D. When companies share their information online."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q20",
+          "question": "A. Major companies in one location.\nB. Emails in the normal format.\nC. All companies in the same sector.\nD. Various aspects of a company's workforce.",
+          "options": [
+            "A. Major companies in one location.",
+            "B. Emails in the normal format.",
+            "C. All companies in the same sector.",
+            "D. Various aspects of a company's workforce."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q21",
+          "question": "A. Job security.\nB. Potential pay raises.\nC. Information about diversity.\nD. Minimum base salary.",
+          "options": [
+            "A. Job security.",
+            "B. Potential pay raises.",
+            "C. Information about diversity.",
+            "D. Minimum base salary."
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "passage_3",
+      "section": "Passage 3",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q22",
+          "question": "A. Original.\nB. Positive.\nC. Surprising.\nD. Important.",
+          "options": [
+            "A. Original.",
+            "B. Positive.",
+            "C. Surprising.",
+            "D. Important."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q23",
+          "question": "A. Dogs can help kids in many ways.\nB. Kids' attitude to dogs is influenced by adults.\nC. Kids and adults alike find in dogs a source of attachment.\nD. Dogs match their behavior with kids as much as with adults.",
+          "options": [
+            "A. Dogs can help kids in many ways.",
+            "B. Kids' attitude to dogs is influenced by adults.",
+            "C. Kids and adults alike find in dogs a source of attachment.",
+            "D. Dogs match their behavior with kids as much as with adults."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q24",
+          "question": "A. Kids need to be aware of the risks in playing with dogs.\nB. Kids differ from adults in their behavior towards dogs.\nC. Dogs view both adults and kids as social companions.\nD. Dogs pay much attention to the kids they live with.",
+          "options": [
+            "A. Kids need to be aware of the risks in playing with dogs.",
+            "B. Kids differ from adults in their behavior towards dogs.",
+            "C. Dogs view both adults and kids as social companions.",
+            "D. Dogs pay much attention to the kids they live with."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q25",
+          "question": "A. Understanding dogs.\nB. Taking care of dogs.\nC. Training dogs.\nD. Associating with dogs.",
+          "options": [
+            "A. Understanding dogs.",
+            "B. Taking care of dogs.",
+            "C. Training dogs.",
+            "D. Associating with dogs."
+          ],
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

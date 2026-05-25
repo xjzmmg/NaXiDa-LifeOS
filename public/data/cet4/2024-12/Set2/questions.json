@@ -1,0 +1,582 @@
+{
+  "writing": {
+    "id": 1,
+    "type": "writing",
+    "topic": "Suppose the university newspaper is inviting submissions from the students for its coming edition on how the students can contribute to a green campus. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "tips": "作文"
+  },
+  "wordFilling": {
+    "id": 2,
+    "type": "wordFilling",
+    "passage": "Scientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons in the part of the brain devoted to hearing. New research from biologists at the University of Maryland ___26___ that sight deprivation also changes the way brain cells ___27___ with one another, shifting the mice's sensitivity to different frequencies.\n\n'This study ___28___ what we are learning about how manipulating vision can have a ___29___ effect on the ability of an animal to hear long after the window for auditory learning was thought to have ___30___,' said Patrick Kanold.\n\nIt was once thought that the sensory regions of the brain were not ___31___ after a critical period in childhood. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to ___33___ frequencies based on what they are used to hearing. The researchers found that, in adult mice, a week in the dark also changed the ___34___ of space to different frequencies.\n\n'We don't know why we are seeing these patterns,' Kanold said. 'We ___35___ that it may have to do with what the mice are paying attention to while they are in the dark.'",
+    "wordBank": [
+      "adaptable",
+      "closed",
+      "distribution",
+      "interact",
+      "narration",
+      "neutral",
+      "permanently",
+      "prescribes",
+      "readily",
+      "registered",
+      "reinforces",
+      "revealed",
+      "significant",
+      "specific",
+      "speculate"
+    ],
+    "blanks": [
+      {
+        "position": 1,
+        "answer": "L"
+      },
+      {
+        "position": 2,
+        "answer": "D"
+      },
+      {
+        "position": 3,
+        "answer": "K"
+      },
+      {
+        "position": 4,
+        "answer": "M"
+      },
+      {
+        "position": 5,
+        "answer": "B"
+      },
+      {
+        "position": 6,
+        "answer": "A"
+      },
+      {
+        "position": 7,
+        "answer": "I"
+      },
+      {
+        "position": 8,
+        "answer": "N"
+      },
+      {
+        "position": 9,
+        "answer": "C"
+      },
+      {
+        "position": 10,
+        "answer": "O"
+      }
+    ]
+  },
+  "paragraphMatching": {
+    "id": 3,
+    "type": "paragraphMatching",
+    "passage": "Why it's wrong to look at work-life balance as an achievement\nA) Few topics have been so endlessly analysed as work-life balance.\nB) 'I'm going to put in eight hours' worth of work, and then I'm going to put in eight hours' worth of me time,' says Anat Lechner. 'I don't think it's such a simple formula.'\nC) Some researchers now suggest work-life balance may be more of a lifelong process.\nD) About 30% of the men and 50% of the women reported resisting working long hours.\nE) Workers who rejected long hours had similar strategies for maintaining work-life balance.\nF) Five steps were identified that respondents with better work-life balance used.\nG) 'Awareness of your emotional state is essential,' says Lupu.\nH) 'We come home and mentally we may still be processing things that happened at work.'\nI) Companies and managers can play a key role in creating a better environment.\nJ) Employees in redesigned workplaces reported less stress and less burnout.\nK) 'The root problem is unrealistic expectations of what we're asked to do on the work side.'\nL) 'Talking about work-life balance is a very privileged conversation.'",
+    "sentences": [
+      {
+        "text": "36. According to a management expert, work-life balance is not as simple as giving equal amounts of time to work and personal life.",
+        "answer": "B"
+      },
+      {
+        "text": "37. Research found that those who are given greater flexibility at work are less stressed and more likely to stay in their jobs.",
+        "answer": "J"
+      },
+      {
+        "text": "38. Workers who rejected working long hours tended to make regular adjustments in order to achieve work-life balance.",
+        "answer": "E"
+      },
+      {
+        "text": "39. Talking about work-life balance is said to be a privilege reserved for the better-off, not for those who barely make a living.",
+        "answer": "L"
+      },
+      {
+        "text": "40. Knowing one's emotional state is of utmost importance in deciding what changes to make for a better work-life balance.",
+        "answer": "G"
+      },
+      {
+        "text": "41. More female professionals reported being reluctant to work overtime than their male counterparts.",
+        "answer": "D"
+      },
+      {
+        "text": "42. Without organizational support, any personal effort to maintain work-life balance will be unsuccessful.",
+        "answer": "K"
+      },
+      {
+        "text": "43. The question of how to achieve work-life balance has long been the main subject of discussion among workers.",
+        "answer": "A"
+      },
+      {
+        "text": "44. You may not actually experience emotional wellbeing at home if you remain occupied with what happened at work.",
+        "answer": "H"
+      },
+      {
+        "text": "45. Some researchers suggest that work-life balance is not a goal to achieve, but a process for life to be adjusted promptly.",
+        "answer": "C"
+      }
+    ]
+  },
+  "readingComprehension": [
+    {
+      "id": 4,
+      "type": "readingComprehension",
+      "article": "As a university student, I've come to realize just how little I know about money. Australia's youth are being done a great disservice by not receiving any consistent financial education.\n\nI've read some financial education books, done some online learning, but I still wished that I didn't have to play catch-up with the money world.\n\nAfter talking to my friends, I realized that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind.\n\nA financial education subject should be integrated throughout the whole of high school, allowing students to gradually expand their financial literacy.\n\nGiving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security.",
+      "questions": [
+        {
+          "question": "46. What has the author come to realize since entering university?",
+          "options": [
+            "A. He needs a crash course on financial terms.",
+            "B. He is very much lacking in financial literacy.",
+            "C. It requires consistent education to be financially independent.",
+            "D. It is unrealistic to give all Australian youth a financial education."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "47. How did the author feel in today's money world?",
+          "options": [
+            "A. Badly equipped to survive.",
+            "B. Ignorant of financial literature.",
+            "C. Barely capable of moving ahead.",
+            "D. Overwhelmed by the resources online."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "48. What did the author realize after talking to his friends?",
+          "options": [
+            "A. They were as keen as he was on financial matters.",
+            "B. The schooling system was to blame for his trouble.",
+            "C. High schoolers knew nothing about the modern financial world.",
+            "D. Financial courses were as unpopular as compulsory English classes."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "49. What is the author's idea of a financial education course?",
+          "options": [
+            "A. It should foresee students' needs after graduation.",
+            "B. It should provide students with some basic knowledge.",
+            "C. It should be taught the same way as English is taught.",
+            "D. It should be integrated into high school education."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "50. What would financial literacy do to young people?",
+          "options": [
+            "A. Allow them to enter adulthood with financial security.",
+            "B. Enable them to look after themselves without worrying about money.",
+            "C. Render them confident and secure in terms of money management.",
+            "D. Help them become familiar with the world of money."
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "readingComprehension",
+      "article": "Chocolates save us from many things, especially emotional distress. Recently, scientists claimed that they can become extinct by 2050!\n\nChocolate trees require very specific weather conditions to prosper. Fifty percent of the world's cocoa beans come from West Africa. These countries will experience temperature increase due to global warming, endangering cacao farms.\n\nThese farms will have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife.\n\nScientists are trying to modify the species with a gene-editing technology called CRISPR, which will transform the seedlings into a species that survives in a drier and warmer climate.",
+      "questions": [
+        {
+          "question": "51. What do people believe chocolates can do?",
+          "options": [
+            "A. Cheer them up instantly.",
+            "B. Create happy calories.",
+            "C. Conceal emotional distress.",
+            "D. Relieve them of heart trouble."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "52. What was scientists' recent assertion about chocolates?",
+          "options": [
+            "A. They could become a rare treat in the near future.",
+            "B. They could calm people down a bit in times of crisis.",
+            "C. They could prevent people from getting heartbroken.",
+            "D. They could become unavailable in less than 30 years."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "53. What would happen if the cacao farms were shifted to cooler mountainous areas?",
+          "options": [
+            "A. The natural habitat of wildlife there would be ruined.",
+            "B. The cacao farmers would have a tough time to adapt.",
+            "C. The rainforests would be shrinking dramatically.",
+            "D. The quality of cocoa beans would suffer greatly."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "54. What do we learn about the cacao farms in the crisis of global warming?",
+          "options": [
+            "A. They try to seek help from gene-editing scientists.",
+            "B. They decide to move to cooler mountainous areas.",
+            "C. They have suffered a lot due to a decrease in produce.",
+            "D. They have benefited by raising prices of cocoa beans."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "55. What are scientists trying to do in the University of California's new bio-sciences building?",
+          "options": [
+            "A. Build rows of refrigerated greenhouses for research on cacao seedlings.",
+            "B. Gene-edit cacao seedlings for them to withstand a drier, warmer climate.",
+            "C. Produce chocolates with the latest gene-editing technology.",
+            "D. Transplant the genes of tougher plants to cacao seedlings."
+          ],
+          "answer": "B"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "id": 6,
+    "type": "translation",
+    "chinese": "敦煌莫高窟（Mogao Grottoes）数字展示中心于2014年开放启用，是莫高窟保护利用工程的重要组成部分。展示中心采用数字技术和多媒体展示手段，使游客进入洞窟参观之前就能了解莫高窟的历史文化，鉴赏莫高窟的艺术经典。这将减少开放洞窟的数量，缩短游客在洞窟内的逗留时间，减轻参观对莫高窟造成的影响，以使这一世界文化遗产得到妥善保护、长久利用。",
+    "reference": "The Digital Exhibition Center of the Mogao Grottoes was opened and put into use in 2014. It is an important part of the Mogao Grottoes protection and utilization project. The exhibition center uses digital technology and multimedia display methods to enable tourists to understand the history and culture of the Mogao Grottoes and appreciate its artistic masterpieces before entering the caves for a visit. This will reduce the number of open caves, shorten the time tourists spend in the caves, and alleviate the impact of visits on the Mogao Grottoes, so as to ensure the proper protection and long-term utilization of this world cultural heritage."
+  },
+  "listening": [
+    {
+      "id": "news_1",
+      "section": "News Report 1",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "A. They will see a 27% higher price to buy natural gas\nB. They will have insufficient heating oil to keep warm.\nC. They will have a costly bill to pay to heat their homes.\nD. They will experience the coldest winter in four decades.",
+          "options": [
+            "A. They will see a 27% higher price to buy natural gas",
+            "B. They will have insufficient heating oil to keep warm.",
+            "C. They will have a costly bill to pay to heat their homes.",
+            "D. They will experience the coldest winter in four decades."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q2",
+          "question": "A. Provided additional funding to Low Income Home Energy Assistance Program.\nB. Assured U.S. citizens of an increase in energy supplies by the end of this year.\nC. Predicted a 10% jump in heating bills for most U.S. households this winter.\nD. Decided on this year's energy assistance package of $8 billion in total.",
+          "options": [
+            "A. Provided additional funding to Low Income Home Energy Assistance Program.",
+            "B. Assured U.S. citizens of an increase in energy supplies by the end of this year.",
+            "C. Predicted a 10% jump in heating bills for most U.S. households this winter.",
+            "D. Decided on this year's energy assistance package of $8 billion in total."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "news_2",
+      "section": "News Report 2",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q3",
+          "question": "A. They care less about their diet now than before.\nB. They may lack adequate knowledge of healthy food.\nC. They may hold too optimistic a view about their diet.\nD. They pay insufficient attention to their choice of food.",
+          "options": [
+            "A. They care less about their diet now than before.",
+            "B. They may lack adequate knowledge of healthy food.",
+            "C. They may hold too optimistic a view about their diet.",
+            "D. They pay insufficient attention to their choice of food."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q4",
+          "question": "A. Those who finished 24-hour food questionnaires.\nB. Those who fully understood the rating scale.\nC. Those who cared about food quality.\nD. Those who rated their diet as poor.",
+          "options": [
+            "A. Those who finished 24-hour food questionnaires.",
+            "B. Those who fully understood the rating scale.",
+            "C. Those who cared about food quality.",
+            "D. Those who rated their diet as poor."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "news_3",
+      "section": "News Report 3",
+      "type": "news_report",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q5",
+          "question": "A. They experienced a heartbreaking moment.\nB. They gathered together to rescue an elephant.\nC. They heard a noise from the bottom of a well.\nD. They found an elephant wandering around a well.",
+          "options": [
+            "A. They experienced a heartbreaking moment.",
+            "B. They gathered together to rescue an elephant.",
+            "C. They heard a noise from the bottom of a well.",
+            "D. They found an elephant wandering around a well."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q6",
+          "question": "A. To borrow their crane.\nB. To ask them for help.\nC. To report the strange noise.\nD. To get food for the elephant.",
+          "options": [
+            "A. To borrow their crane.",
+            "B. To ask them for help.",
+            "C. To report the strange noise.",
+            "D. To get food for the elephant."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q7",
+          "question": "A. The elephant was able to return to the jungle.\nB. The army officers were examined for injuries.\nC. The army officers were rewarded for their rescue efforts.\nD. The elephant was given medical treatment for many days.",
+          "options": [
+            "A. The elephant was able to return to the jungle.",
+            "B. The army officers were examined for injuries.",
+            "C. The army officers were rewarded for their rescue efforts.",
+            "D. The elephant was given medical treatment for many days."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "conversation_1",
+      "section": "Long Conversation 1",
+      "type": "long_conversation",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q8",
+          "question": "A. He found it had caused him much inconvenience.\nB. It led him to spend more money than necessary.\nC. It was much less secure than paying with cash.\nD. He wanted to be less dependent on his phone.",
+          "options": [
+            "A. He found it had caused him much inconvenience.",
+            "B. It led him to spend more money than necessary.",
+            "C. It was much less secure than paying with cash.",
+            "D. He wanted to be less dependent on his phone."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q9",
+          "question": "A. Living beyond her means.\nB. Lack of budgeting strategies.\nC. Fashion addiction.\nD. Impulse purchasing.",
+          "options": [
+            "A. Living beyond her means.",
+            "B. Lack of budgeting strategies.",
+            "C. Fashion addiction.",
+            "D. Impulse purchasing."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q10",
+          "question": "A. Eat healthier food with less money.\nB. Order food like burgers and chips.\nC. Avoid getting addicted to junk food.\nD. Pay either in cash or with his phone.",
+          "options": [
+            "A. Eat healthier food with less money.",
+            "B. Order food like burgers and chips.",
+            "C. Avoid getting addicted to junk food.",
+            "D. Pay either in cash or with his phone."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q11",
+          "question": "A. Making a shopping list.\nB. Sticking to his budget.\nC. Withdrawing cash only once a month.\nD. Thinking twice before buying something.",
+          "options": [
+            "A. Making a shopping list.",
+            "B. Sticking to his budget.",
+            "C. Withdrawing cash only once a month.",
+            "D. Thinking twice before buying something."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "conversation_2",
+      "section": "Long Conversation 2",
+      "type": "long_conversation",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q12",
+          "question": "A. He does not enjoy any ball games.\nB. He has to prepare for the future.\nC. He has breathing problems.\nD. He is not up to anything challenging.",
+          "options": [
+            "A. He does not enjoy any ball games.",
+            "B. He has to prepare for the future.",
+            "C. He has breathing problems.",
+            "D. He is not up to anything challenging."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q13",
+          "question": "A. Soccer.\nB. Badminton.\nC. Volleyball.\nD. Basketball.",
+          "options": [
+            "A. Soccer.",
+            "B. Badminton.",
+            "C. Volleyball.",
+            "D. Basketball."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q14",
+          "question": "A. The possibilities of joining the school sports team.\nB. The opportunities of winning some championships.\nC. The chances of getting an athletic scholarship later on.\nD. The odds of becoming a professional sportsman someday.",
+          "options": [
+            "A. The possibilities of joining the school sports team.",
+            "B. The opportunities of winning some championships.",
+            "C. The chances of getting an athletic scholarship later on.",
+            "D. The odds of becoming a professional sportsman someday."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q15",
+          "question": "A. It differs entirely from indoor volleyball.\nB. It appeals to both schoolgirls and schoolboys.\nC. It is less popular than indoor sports in the country.\nD. It is completely different from other outdoor games.",
+          "options": [
+            "A. It differs entirely from indoor volleyball.",
+            "B. It appeals to both schoolgirls and schoolboys.",
+            "C. It is less popular than indoor sports in the country.",
+            "D. It is completely different from other outdoor games."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "passage_1",
+      "section": "Passage 1",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q16",
+          "question": "A. It usually requires years of preparations.\nB. It does a lot of harm to the environment.\nC. It often burns over three hundred tonnes of refined fuel.\nD. It proves to be the most complicated stage of space missions.",
+          "options": [
+            "A. It usually requires years of preparations.",
+            "B. It does a lot of harm to the environment.",
+            "C. It often burns over three hundred tonnes of refined fuel.",
+            "D. It proves to be the most complicated stage of space missions."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q17",
+          "question": "A. They are burnt up in outer space.\nB. They are guided back to Earth.\nC. They are reused up to 100 times.\nD. They are treated as expendable.",
+          "options": [
+            "A. They are burnt up in outer space.",
+            "B. They are guided back to Earth.",
+            "C. They are reused up to 100 times.",
+            "D. They are treated as expendable."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q18",
+          "question": "A. New technologies for bringing back space vehicles for recycling.\nB. The technology for meeting the needs of commercial space travel.\nC. Many of the technologies to limit the impact of space travel on Earth.\nD. The technology for effectively protecting ozone from being destroyed.",
+          "options": [
+            "A. New technologies for bringing back space vehicles for recycling.",
+            "B. The technology for meeting the needs of commercial space travel.",
+            "C. Many of the technologies to limit the impact of space travel on Earth.",
+            "D. The technology for effectively protecting ozone from being destroyed."
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "passage_2",
+      "section": "Passage 2",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q19",
+          "question": "A. It can help unskilled readers feel more secure.\nB. It can encourage reluctant readers to read aloud.\nC. It can strengthen children's confidence in others.\nD. It can boost children's interest in communication.",
+          "options": [
+            "A. It can help unskilled readers feel more secure.",
+            "B. It can encourage reluctant readers to read aloud.",
+            "C. It can strengthen children's confidence in others.",
+            "D. It can boost children's interest in communication."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q20",
+          "question": "A. By motivating children to find out about their favourite pets.\nB. By taking children to the library to borrow books on animals.\nC. By allowing children to surf the internet about pets by themselves.\nD. By showing children how to acquire knowledge about healthy pets.",
+          "options": [
+            "A. By motivating children to find out about their favourite pets.",
+            "B. By taking children to the library to borrow books on animals.",
+            "C. By allowing children to surf the internet about pets by themselves.",
+            "D. By showing children how to acquire knowledge about healthy pets."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q21",
+          "question": "A. By learning that raising pets can do much good.\nB. By watching how healthy pets are brought up.\nC. By hearing about their peers' passion for pets.\nD. By visiting friends who have household pets.",
+          "options": [
+            "A. By learning that raising pets can do much good.",
+            "B. By watching how healthy pets are brought up.",
+            "C. By hearing about their peers' passion for pets.",
+            "D. By visiting friends who have household pets."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "passage_3",
+      "section": "Passage 3",
+      "type": "passage",
+      "transcript": "",
+      "questions": [
+        {
+          "id": "q22",
+          "question": "A. Send would-be students a packet of information.\nB. Update regularly all information on their websites.\nC. Inform prospective students of their yearly enrollment.\nD. Answer questions raised by applicants and their parents.",
+          "options": [
+            "A. Send would-be students a packet of information.",
+            "B. Update regularly all information on their websites.",
+            "C. Inform prospective students of their yearly enrollment.",
+            "D. Answer questions raised by applicants and their parents."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q23",
+          "question": "A. Oversee private institutions directly.\nB. Follow other states' example.\nC. Supervise all schools consistently.\nD. Regulate public institutions by law.",
+          "options": [
+            "A. Oversee private institutions directly.",
+            "B. Follow other states' example.",
+            "C. Supervise all schools consistently.",
+            "D. Regulate public institutions by law."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q24",
+          "question": "A. They are resourceful.\nB. They are competitive.\nC. They provide the best opportunity to realize one's dream.\nD. They appeal most to students from other states in the U.S.",
+          "options": [
+            "A. They are resourceful.",
+            "B. They are competitive.",
+            "C. They provide the best opportunity to realize one's dream.",
+            "D. They appeal most to students from other states in the U.S."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q25",
+          "question": "A. Some students waste much time surfing the net.\nB. Students may need to visit too many websites.\nC. Students have to search for the information.\nD. Some students may lack adequate access.",
+          "options": [
+            "A. Some students waste much time surfing the net.",
+            "B. Students may need to visit too many websites.",
+            "C. Students have to search for the information.",
+            "D. Some students may lack adequate access."
+          ],
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

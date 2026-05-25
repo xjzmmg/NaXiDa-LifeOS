@@ -1,0 +1,493 @@
+{
+  "wordFilling": {
+    "id": 601,
+    "type": "wordFilling",
+    "passage": "The concept of \"digital detox\" has become increasingly popular in recent years, as people seek ways to ___26___ themselves from the constant stimulation of smartphones, social media, and the internet. Research suggests that taking regular breaks from digital devices can have significant ___27___ for both mental health and productivity. A study conducted at the University of California found that employees who checked their email only three times a day reported ___28___ higher levels of concentration and lower stress ___29___ compared to those who checked it constantly. Experts recommend scheduling specific times during the day when all electronic devices are ___30___ in order to focus on tasks without ___31___ . Some companies have even introduced \"no email Fridays\" to encourage face-to-face communication. While technology has undoubtedly improved our lives in many ways, there is growing ___32___ that we may have become overly dependent on digital tools. The key is to find a healthy ___33___ that allows us to enjoy the benefits of technology while also protecting our mental well-being. In a world where we are ___34___ connected, taking a step back can help us reconnect with the people and activities that truly ___35___ us.\nA. reducing   B. detached   C. maintenance   D. significance   E. motivation   F. remarkably   F. maintain   G. significance   H. motivate   I. significance   J. matters   K. offline   L. matters   M. distraction   N. levels   O. awareness",
+    "wordBank": [
+      "A. reducing",
+      "B. detached",
+      "C. maintenance",
+      "D. significance",
+      "E. motivation",
+      "F. remarkably",
+      "G. significance",
+      "H. motivate",
+      "I. awareness",
+      "J. matters",
+      "K. offline",
+      "L. matters",
+      "M. distraction",
+      "N. levels",
+      "O. awareness"
+    ],
+    "blanks": [
+      {
+        "position": 1,
+        "answer": "B"
+      },
+      {
+        "position": 2,
+        "answer": "G"
+      },
+      {
+        "position": 3,
+        "answer": "N"
+      },
+      {
+        "position": 4,
+        "answer": "D"
+      },
+      {
+        "position": 5,
+        "answer": "K"
+      },
+      {
+        "position": 6,
+        "answer": "M"
+      },
+      {
+        "position": 7,
+        "answer": "I"
+      },
+      {
+        "position": 8,
+        "answer": "J"
+      },
+      {
+        "position": 9,
+        "answer": "F"
+      },
+      {
+        "position": 10,
+        "answer": "A"
+      }
+    ]
+  },
+  "paragraphMatching": {
+    "id": 602,
+    "type": "paragraphMatching",
+    "passage": "A. Urban farming, once a niche practice, is rapidly transforming cities around the world. From rooftop gardens in Singapore to vertical farms in Chicago, urban agriculture is helping to address food security, reduce carbon footprints, and build more resilient communities. In Tokyo, a former factory building has been converted into a multi-story farm that produces over 30 varieties of vegetables without the use of pesticides. The farm sells its produce directly to local restaurants, creating a truly local food system.\nB. The environmental benefits of urban farming are significant. By growing food closer to where it is consumed, urban farms dramatically reduce transportation emissions. They also help to reduce the urban heat island effect by absorbing heat and releasing moisture through a process called evapotranspiration. Some urban farms are even being used to manage stormwater runoff, preventing polluted water from entering city sewers and waterways.\nC. Despite its benefits, urban farming faces considerable challenges. Land in cities is expensive and often contaminated with heavy metals from past industrial use. Water can also be scarce in urban areas, making irrigation difficult. Moreover, urban farmers must navigate complex zoning regulations that were not designed with agriculture in mind. Nevertheless, advocates argue that the long-term benefits far outweigh these obstacles.\nD. Community gardens have emerged as one of the most accessible forms of urban farming. These shared spaces allow city residents to grow their own food while building social connections with their neighbors. In Detroit, a city that has suffered from economic decline, community gardens have become anchors of neighborhood revitalization. They provide fresh produce in areas where access to healthy food is limited.\nE. Technology is playing an increasingly important role in urban agriculture. Hydroponics, aquaponics, and other soilless growing methods allow crops to be grown in controlled environments year-round. These systems use up to 90 percent less water than traditional farming and can be installed in spaces that would otherwise be unusable. Some experts predict that vertical farms could eventually produce a significant portion of the world's food supply.\nF. The economic model of urban farming is still evolving. While some operations are profitable, many urban farms rely on grants, donations, and volunteer labor to survive. Critics question whether urban farming can ever scale to meet global food demand. Supporters counter that urban agriculture is not meant to replace rural farming but to complement it, creating a more distributed and resilient food system.\nG. Looking ahead, city planners are increasingly incorporating urban farms into their long-term visions. Singapore has set a target of producing 30 percent of its nutritional needs locally by 2030. In Paris, the city government offers subsidies to residents who install rooftop gardens. As climate change makes traditional farming more unpredictable, urban farming is likely to become an increasingly important part of how we feed the world's growing population.",
+    "sentences": [
+      {
+        "text": "36. Urban farming is gaining popularity as a sustainable way to produce food within cities.",
+        "answer": "A"
+      },
+      {
+        "text": "37. Urban farms help reduce city temperatures and manage rainwater effectively.",
+        "answer": "B"
+      },
+      {
+        "text": "38. Community gardens not only provide food but also strengthen neighborhood ties.",
+        "answer": "D"
+      },
+      {
+        "text": "39. Advanced growing technologies enable urban farms to operate with minimal water usage.",
+        "answer": "E"
+      },
+      {
+        "text": "40. Some cities are now officially supporting urban agriculture through policy initiatives.",
+        "answer": "G"
+      }
+    ]
+  },
+  "readingComprehension": {
+    "id": 603,
+    "type": "readingComprehension",
+    "article": "If you've ever been frustrated with a customer service chatbot, new research suggests your frustration may be justified. A study published in the journal Experimental Psychology found that people who interact with artificial intelligence before speaking with a human are more likely to feel emotionally exhausted and less satisfied with their overall experience.\nResearchers conducted two experiments. In the first, 1,200 participants were divided into three groups: one interacted only with a human agent, one interacted only with an AI chatbot, and one interacted with a chatbot followed by a human. The results showed that participants who went through the chatbot first reported significantly higher levels of emotional exhaustion and lower satisfaction scores than those who spoke with a human from the start.\nThe second experiment explored why this effect occurs. The researchers found that interacting with an AI chatbot created a sense of psychological distance. Participants felt they had to over-explain their problems to the chatbot, and the lack of human empathy made them feel unheard. When they finally spoke with a human, they brought this negative experience with them, coloring their perception of the interaction.\nDr. Sarah Chen, one of the study's authors, explains: \"People don't just want solutions — they want to feel understood. Chatbots, no matter how sophisticated, lack the emotional intelligence to provide that feeling.\" She adds that companies should consider using AI to assist human agents rather than replace them, particularly for complex or emotionally sensitive issues.\nThe findings have implications for businesses that have invested heavily in AI-powered customer service. While chatbots can handle routine inquiries efficiently, the research suggests they may be harming customer loyalty in cases where emotional support is needed.",
+    "questions": [
+      {
+        "question": "41. What did the study find about customers who interacted with a chatbot first?",
+        "options": [
+          "A. They resolved their problems more quickly.",
+          "B. They were more satisfied with the service.",
+          "C. They felt more emotionally tired.",
+          "D. They preferred chatbots to human agents."
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "42. Why did chatbot users feel emotionally exhausted according to the research?",
+        "options": [
+          "A. The chatbot responded too slowly.",
+          "B. Chatbots lacked psychological understanding.",
+          "C. The chatbot gave incorrect solutions.",
+          "D. Human agents were unavailable."
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "43. What does Dr. Sarah Chen suggest companies should do?",
+        "options": [
+          "A. Replace all human agents with AI.",
+          "B. Use AI alongside human agents.",
+          "C. Remove chatbots entirely from customer service.",
+          "D. Train chatbots to express emotions."
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "44. What is the main idea of the passage?",
+        "options": [
+          "A. AI chatbots are more efficient than human agents.",
+          "B. Chatbots may negatively affect customer satisfaction.",
+          "C. Customer service should be fully automated.",
+          "D. Emotionally sensitive issues are best handled by AI."
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "translation": {
+    "id": 604,
+    "type": "translation",
+    "chinese": "随着人工智能技术的快速发展，它已经渗透到我们生活的方方面面。从智能家居设备到在线教育平台，人工智能正在改变我们的工作方式、学习方式和社交方式。一方面，人工智能提高了效率，节省了时间和精力；另一方面，它也引发了一些担忧，比如隐私问题和就业安全问题。我们需要在享受人工智能带来便利的同时，认真思考如何应对它带来的挑战。",
+    "reference": "With the rapid development of artificial intelligence technology, it has penetrated every aspect of our lives. From smart home devices to online education platforms, AI is changing the way we work, learn, and socialize. On one hand, AI improves efficiency and saves time and effort; on the other hand, it has also raised concerns, such as privacy issues and employment security. We need to enjoy the convenience brought by AI while seriously thinking about how to address its challenges."
+  },
+  "writing": {
+    "id": 605,
+    "type": "writing",
+    "topic": "For this part, you are allowed 30 minutes to write a composition on the topic: The Impact of Artificial Intelligence on Daily Life. You should write at least 120 words but no more than 180 words.",
+    "tips": "You should illustrate your point with specific reasons and examples. Write your composition on the Answer Sheet."
+  },
+  "listening": [
+    {
+      "id": "news_1",
+      "section": "News Report 1",
+      "type": "news_report",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - News Report 1)",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Why did the six residents have to find another place to stay?",
+          "options": [
+            "A. Due to a fire alarm in their apartments.",
+            "B. Because of the smoke and heat damage.",
+            "C. Due to the water used to extinguish the flames.",
+            "D. Because of the collapse of the three-story building."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q2",
+          "question": "What does the news report say the Norwalk Fire Marshal is doing?",
+          "options": [
+            "A. Investigating the cause of the incident.",
+            "B. Helping search for the suspect of the crime.",
+            "C. Rescuing the businessmen trapped in the building.",
+            "D. Checking town records for the property developer."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "news_2",
+      "section": "News Report 2",
+      "type": "news_report",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - News Report 2)",
+      "questions": [
+        {
+          "id": "q3",
+          "question": "What have a number of past studies found about season of birth?",
+          "options": [
+            "A. It plays a less important role in one's health than nutrient intake.",
+            "B. It impacts people's health to a lesser degree than sun exposure.",
+            "C. It is associated with people's mental health conditions.",
+            "D. It is linked with older adults' symptoms of depression."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q4",
+          "question": "What did the new study find about the relationship between participants' month of birth and symptoms of depression?",
+          "options": [
+            "A. It was indefinite.",
+            "B. It was systematic.",
+            "C. It was straightforward.",
+            "D. It was insignificant."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "news_3",
+      "section": "News Report 3",
+      "type": "news_report",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - News Report 3)",
+      "questions": [
+        {
+          "id": "q5",
+          "question": "What do the researchers' tests show about the cloned dog?",
+          "options": [
+            "A. It has helped solve several murder cases.",
+            "B. It has become a star police dog in Beijing.",
+            "C. It has surpassed its mother in performance.",
+            "D. It has done better than naturally born dogs."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q6",
+          "question": "What is the scientists' purpose in cloning police dogs?",
+          "options": [
+            "A. To speed up investigation into criminal cases.",
+            "B. To test the feasibility of cloning technology.",
+            "C. To cut down training expenses.",
+            "D. To reduce their training time."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q7",
+          "question": "Why does the news report say the scientists' goal is not yet possible?",
+          "options": [
+            "A. Cloning is too complicated a process.",
+            "B. The technology is yet to be accepted.",
+            "C. Cloning is ethically controversial.",
+            "D. The technology is too expensive."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "conversation_1",
+      "section": "Long Conversation 1",
+      "type": "long_conversation",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - Long Conversation 1)",
+      "questions": [
+        {
+          "id": "q8",
+          "question": "How did the man get to know about the book The Three Body Problem?",
+          "options": [
+            "A. He read it somewhere online.",
+            "B. He heard about it from a coworker.",
+            "C. He read an article reviewing it.",
+            "D. He watched a TV series based on it."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q9",
+          "question": "What does the woman say she can't remember about the book's author?",
+          "options": [
+            "A. His publications.",
+            "B. His first book.",
+            "C. His address",
+            "D. His name."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q10",
+          "question": "What does the man have to do to finish his thesis?",
+          "options": [
+            "A. Collect a lot more data.",
+            "B. Relax a bit less often.",
+            "C. Clarify many new concepts",
+            "D. Read more reference books."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q11",
+          "question": "What will the man most probably do first after the conversation?",
+          "options": [
+            "A. Find out the show's most interesting episodes.",
+            "B. Watch the series together with the woman.",
+            "C. Get an e-Copy of the book to read.",
+            "D. Check to see when the show starts."
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "conversation_2",
+      "section": "Long Conversation 2",
+      "type": "long_conversation",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - Long Conversation 2)",
+      "questions": [
+        {
+          "id": "q12",
+          "question": "Why does the woman call the man?",
+          "options": [
+            "A. To check the prices of his farm produce.",
+            "B. To ask the way to the Newcastle City Hall.",
+            "C. To inquire about the vegetarian food festival.",
+            "D. To seek the man's help with her work on the farm."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q13",
+          "question": "What is the man still looking for?",
+          "options": [
+            "A. Bakers.",
+            "B. Vendors.",
+            "C. Vegetarians.",
+            "D. Organisers."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q14",
+          "question": "What does the man say they are getting close to?",
+          "options": [
+            "A. The issuing of certificates to vendors.",
+            "B. The completion of the baking task.",
+            "C. The festival they are organising.",
+            "D. The deadline for application."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q15",
+          "question": "What does the man finally ask the woman to remember?",
+          "options": [
+            "A. The closing date of submission.",
+            "B. The website of his company.",
+            "C. The details of the ceremony.",
+            "D. The organiser's address."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "passage_1",
+      "section": "Passage 1",
+      "type": "passage",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - Passage 1)",
+      "questions": [
+        {
+          "id": "q16",
+          "question": "Why has wild camping become popular in the UK?",
+          "options": [
+            "A. Most scenic sites have been closed.",
+            "B. Access to official campsites is limited.",
+            "C. Health experts advise going outdoors.",
+            "D. People have more time during the summer."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q17",
+          "question": "Why is camping banned for part of the summer in public parks?",
+          "options": [
+            "A. It is strongly opposed by nearby residents.",
+            "B. It leads to much waste of public money.",
+            "C. It has caused environmental concerns.",
+            "D. It has created conflicts among campers."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q18",
+          "question": "What does the speaker suggest campers do?",
+          "options": [
+            "A. Look for open land in Scotland.",
+            "B. Leave no trace of their camping.",
+            "C. Avoid getting close to wilderness.",
+            "D. Ask for permission from authorities."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "passage_2",
+      "section": "Passage 2",
+      "type": "passage",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - Passage 2)",
+      "questions": [
+        {
+          "id": "q19",
+          "question": "hat does the passage say about pink dolphins?",
+          "options": [
+            "A. They outcompete mythical creatures.",
+            "B. They usually mind their own business.",
+            "C. They truly exist in the Amazon region.",
+            "D. They resemble alarmingly large snakes."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q20",
+          "question": "What is the unusual coloring of pink dolphins believed to originate in?",
+          "options": [
+            "A. Scar tissue from dolphins' fighting.",
+            "B. Skin infection from water pollution.",
+            "C. Unhealed wounds from snake bites.",
+            "D. Swimming along in seasonal floods."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q21",
+          "question": "What has become of the Amazon wetland system since 2018?",
+          "options": [
+            "A. It has been shrinking at an astonishing pace.",
+            "B. It has been placed under international protection.",
+            "C. It has been appealing to both freshwater and sea dolphins",
+            "D. It has been abandoned as a battleground for male dolphins."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "passage_3",
+      "section": "Passage 3",
+      "type": "passage",
+      "transcript": "(Transcript placeholder for 2023-12 Set6 - Passage 3)",
+      "questions": [
+        {
+          "id": "q22",
+          "question": "What do we learn from a new survey by Merrill Lynch/Age Wave?",
+          "options": [
+            "A. About 58%of young adults call parental support the new normal.",
+            "B. Most adult children enjoy increasing sources of financial support.",
+            "C. A full 70%of the young adults cannot afford to buy a car by themselves.",
+            "D. Most early adults cannot sustain their lifestyles without parental support."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q23",
+          "question": "Why did most young adults in the survey say financial support to children aged 25 to 34 is a bad thing?",
+          "options": [
+            "A. It renders them dependent.",
+            "B. It causes them to lose dignity.",
+            "C. It makes them mentally immature.",
+            "D. It hinders them from getting ahead."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q24",
+          "question": "What did the respondents in the survey say regarding financial independence?",
+          "options": [
+            "A. It challenges one's willpower.",
+            "B. It results from education.",
+            "C. It calls for due assistance.",
+            "D. It defines adulthood."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q25",
+          "question": "What is one big reason young adults are struggling?",
+          "options": [
+            "A. Current lifestyles.",
+            "B. Poor budgeting.",
+            "C. College loans.",
+            "D. Emergency expenses."
+          ],
+          "answer": "C"
+        }
+      ]
+    }
+  ]
+}

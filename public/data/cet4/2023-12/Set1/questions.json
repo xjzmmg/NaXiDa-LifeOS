@@ -1,0 +1,582 @@
+{
+  "listening": [
+    {
+      "id": "news_1",
+      "section": "News Report 1",
+      "type": "news_report",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - News Report 1)",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Why did the six residents have to find another place to stay?",
+          "options": [
+            "A. Due to a fire alarm in their apartments.",
+            "B. Because of the smoke and heat damage.",
+            "C. Due to the water used to extinguish the flames.",
+            "D. Because of the collapse of the three-story building."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q2",
+          "question": "What does the news report say the Norwalk Fire Marshal is doing?",
+          "options": [
+            "A. Investigating the cause of the incident.",
+            "B. Helping search for the suspect of the crime.",
+            "C. Rescuing the businessmen trapped in the building.",
+            "D. Checking town records for the property developer."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "news_2",
+      "section": "News Report 2",
+      "type": "news_report",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - News Report 2)",
+      "questions": [
+        {
+          "id": "q3",
+          "question": "What have a number of past studies found about season of birth?",
+          "options": [
+            "A. It plays a less important role in one's health than nutrient intake.",
+            "B. It impacts people's health to a lesser degree than sun exposure.",
+            "C. It is associated with people's mental health conditions.",
+            "D. It is linked with older adults' symptoms of depression."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q4",
+          "question": "What did the new study find about the relationship between participants' month of birth and symptoms of depression?",
+          "options": [
+            "A. It was indefinite.",
+            "B. It was systematic.",
+            "C. It was straightforward.",
+            "D. It was insignificant."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "news_3",
+      "section": "News Report 3",
+      "type": "news_report",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - News Report 3)",
+      "questions": [
+        {
+          "id": "q5",
+          "question": "What do the researchers' tests show about the cloned dog?",
+          "options": [
+            "A. It has helped solve several murder cases.",
+            "B. It has become a star police dog in Beijing.",
+            "C. It has surpassed its mother in performance.",
+            "D. It has done better than naturally born dogs."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q6",
+          "question": "What is the scientists' purpose in cloning police dogs?",
+          "options": [
+            "A. To speed up investigation into criminal cases.",
+            "B. To test the feasibility of cloning technology.",
+            "C. To cut down training expenses.",
+            "D. To reduce their training time."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q7",
+          "question": "Why does the news report say the scientists' goal is not yet possible?",
+          "options": [
+            "A. Cloning is too complicated a process.",
+            "B. The technology is yet to be accepted.",
+            "C. Cloning is ethically controversial.",
+            "D. The technology is too expensive."
+          ],
+          "answer": "D"
+        }
+      ]
+    },
+    {
+      "id": "conversation_1",
+      "section": "Long Conversation 1",
+      "type": "long_conversation",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - Long Conversation 1)",
+      "questions": [
+        {
+          "id": "q8",
+          "question": "How did the man get to know about the book The Three Body Problem?",
+          "options": [
+            "A. He read it somewhere online.",
+            "B. He heard about it from a coworker.",
+            "C. He read an article reviewing it.",
+            "D. He watched a TV series based on it."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q9",
+          "question": "What does the woman say she can't remember about the book's author?",
+          "options": [
+            "A. His publications.",
+            "B. His first book.",
+            "C. His address",
+            "D. His name."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q10",
+          "question": "What does the man have to do to finish his thesis?",
+          "options": [
+            "A. Collect a lot more data.",
+            "B. Relax a bit less often.",
+            "C. Clarify many new concepts",
+            "D. Read more reference books."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q11",
+          "question": "What will the man most probably do first after the conversation?",
+          "options": [
+            "A. Find out the show's most interesting episodes.",
+            "B. Watch the series together with the woman.",
+            "C. Get an e-Copy of the book to read.",
+            "D. Check to see when the show starts."
+          ],
+          "answer": "C"
+        }
+      ]
+    },
+    {
+      "id": "conversation_2",
+      "section": "Long Conversation 2",
+      "type": "long_conversation",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - Long Conversation 2)",
+      "questions": [
+        {
+          "id": "q12",
+          "question": "Why does the woman call the man?",
+          "options": [
+            "A. To check the prices of his farm produce.",
+            "B. To ask the way to the Newcastle City Hall.",
+            "C. To inquire about the vegetarian food festival.",
+            "D. To seek the man's help with her work on the farm."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q13",
+          "question": "What is the man still looking for?",
+          "options": [
+            "A. Bakers.",
+            "B. Vendors.",
+            "C. Vegetarians.",
+            "D. Organisers."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q14",
+          "question": "What does the man say they are getting close to?",
+          "options": [
+            "A. The issuing of certificates to vendors.",
+            "B. The completion of the baking task.",
+            "C. The festival they are organising.",
+            "D. The deadline for application."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q15",
+          "question": "What does the man finally ask the woman to remember?",
+          "options": [
+            "A. The closing date of submission.",
+            "B. The website of his company.",
+            "C. The details of the ceremony.",
+            "D. The organiser's address."
+          ],
+          "answer": "A"
+        }
+      ]
+    },
+    {
+      "id": "passage_1",
+      "section": "Passage 1",
+      "type": "passage",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - Passage 1)",
+      "questions": [
+        {
+          "id": "q16",
+          "question": "Why has wild camping become popular in the UK?",
+          "options": [
+            "A. Most scenic sites have been closed.",
+            "B. Access to official campsites is limited.",
+            "C. Health experts advise going outdoors.",
+            "D. People have more time during the summer."
+          ],
+          "answer": "B"
+        },
+        {
+          "id": "q17",
+          "question": "Why is camping banned for part of the summer in public parks?",
+          "options": [
+            "A. It is strongly opposed by nearby residents.",
+            "B. It leads to much waste of public money.",
+            "C. It has caused environmental concerns.",
+            "D. It has created conflicts among campers."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q18",
+          "question": "What does the speaker suggest campers do?",
+          "options": [
+            "A. Look for open land in Scotland.",
+            "B. Leave no trace of their camping.",
+            "C. Avoid getting close to wilderness.",
+            "D. Ask for permission from authorities."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "passage_2",
+      "section": "Passage 2",
+      "type": "passage",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - Passage 2)",
+      "questions": [
+        {
+          "id": "q19",
+          "question": "hat does the passage say about pink dolphins?",
+          "options": [
+            "A. They outcompete mythical creatures.",
+            "B. They usually mind their own business.",
+            "C. They truly exist in the Amazon region.",
+            "D. They resemble alarmingly large snakes."
+          ],
+          "answer": "C"
+        },
+        {
+          "id": "q20",
+          "question": "What is the unusual coloring of pink dolphins believed to originate in?",
+          "options": [
+            "A. Scar tissue from dolphins' fighting.",
+            "B. Skin infection from water pollution.",
+            "C. Unhealed wounds from snake bites.",
+            "D. Swimming along in seasonal floods."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q21",
+          "question": "What has become of the Amazon wetland system since 2018?",
+          "options": [
+            "A. It has been shrinking at an astonishing pace.",
+            "B. It has been placed under international protection.",
+            "C. It has been appealing to both freshwater and sea dolphins",
+            "D. It has been abandoned as a battleground for male dolphins."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": "passage_3",
+      "section": "Passage 3",
+      "type": "passage",
+      "transcript": "(Transcript placeholder for 2023-12 Set1 - Passage 3)",
+      "questions": [
+        {
+          "id": "q22",
+          "question": "What do we learn from a new survey by Merrill Lynch/Age Wave?",
+          "options": [
+            "A. About 58%of young adults call parental support the new normal.",
+            "B. Most adult children enjoy increasing sources of financial support.",
+            "C. A full 70%of the young adults cannot afford to buy a car by themselves.",
+            "D. Most early adults cannot sustain their lifestyles without parental support."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q23",
+          "question": "Why did most young adults in the survey say financial support to children aged 25 to 34 is a bad thing?",
+          "options": [
+            "A. It renders them dependent.",
+            "B. It causes them to lose dignity.",
+            "C. It makes them mentally immature.",
+            "D. It hinders them from getting ahead."
+          ],
+          "answer": "A"
+        },
+        {
+          "id": "q24",
+          "question": "What did the respondents in the survey say regarding financial independence?",
+          "options": [
+            "A. It challenges one's willpower.",
+            "B. It results from education.",
+            "C. It calls for due assistance.",
+            "D. It defines adulthood."
+          ],
+          "answer": "D"
+        },
+        {
+          "id": "q25",
+          "question": "What is one big reason young adults are struggling?",
+          "options": [
+            "A. Current lifestyles.",
+            "B. Poor budgeting.",
+            "C. College loans.",
+            "D. Emergency expenses."
+          ],
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "id": 6,
+    "type": "writing",
+    "topic": "Suppose   your   university    is   seeking    students'opinions    on   whether    university   sports facilities  should  be  open  to  the  public.You  are  now  to  write  an  essay  to  express  your  view.You  will  have  30  minutes for  the  task.You  should  write  at  least  120  words  but  no  more than 180  words.",
+    "tips": "作文"
+  },
+  "wordFilling": {
+    "id": 1,
+    "type": "wordFilling",
+    "passage": "A team of researchers led by Priyanka Joshi examined the degree to which men and women relied on \"communicative abstraction\" to verbally convey their ideas and emotions. Communicative abstraction, according to the researchers, reflects the tendency of people to use \"abstract speech that focuses on the broader picture and ___26___ ultimate purpose of action rather than concrete speech focusing on details and the means of ___27___ attaining action.\" Interestingly, they found that men were far more likely to speak in the abstract than were women.\n\nTo arrive at this ___28___ conclusion, the researchers examined the linguistic (语言的) patterns of men and women in over 600, 000 blog posts written on websites. To do this, the researchers computed abstractness ratings for ___29___ approximately 40, 000 commonly used words in the English language. Words considered to be concrete could be easily visualized, such as \"table\" or \"chair\". Words that were more ___30___ difficult to visualize, for example, \"justice\" or \"morality,\" were considered to be more abstract. They found that men used ___31___ significantly more abstract language in their blog posts.\n\nWhat is the ___32___ source of this effect? The researchers suggest that power differences between the genders—that is, men having more power in society—might be a key determinant. For instance, in a follow-up study conducted with a sample of 300 students, the researchers ___33___ manipulated power dynamics in an interpersonal setting to see if this would influence communicative abstraction. They found that participants in a high-power interviewer role were more likely to give abstract descriptions of behaviors than were participants in a low-power interviewee role. This suggests that communicating more abstractly does not reflect a ___34___ fixed tendency of men or women but rather ___35___ signals within specific contexts.\n",
+    "wordBank": [
+      "approximately",
+      "approved",
+      "bond",
+      "classified",
+      "clearing",
+      "come",
+      "daily",
+      "definitely",
+      "inactive",
+      "recommended",
+      "reaping",
+      "signals",
+      "significantly",
+      "source",
+      "ultimate"
+    ],
+    "blanks": [
+      {
+        "position": 1,
+        "answer": "O"
+      },
+      {
+        "position": 2,
+        "answer": "B"
+      },
+      {
+        "position": 3,
+        "answer": "C"
+      },
+      {
+        "position": 4,
+        "answer": "A"
+      },
+      {
+        "position": 5,
+        "answer": "D"
+      },
+      {
+        "position": 6,
+        "answer": "M"
+      },
+      {
+        "position": 7,
+        "answer": "N"
+      },
+      {
+        "position": 8,
+        "answer": "I"
+      },
+      {
+        "position": 9,
+        "answer": "F"
+      },
+      {
+        "position": 10,
+        "answer": "E"
+      }
+    ]
+  },
+  "paragraphMatching": {
+    "id": 2,
+    "type": "paragraphMatching",
+    "passage": " A.Hal  Hershfield,a  psychologist  at  the  UCLA  Anderson  School  of  Management,wanted  to  know why  people  weren't  saving  for  retirement.Across  the  board,people  are  living  longer.Logically, they'll  need  more  money  to  live  comfortably  in  their  post-work  years.And  yet,savings  rates  in the  U.S.have  gone   down  in  recent   decades,not  up.B.To  help  explain  this  seemingly  irrational  behavior,Hershfield  and  his  team  scanned  the  brains  of study  participants  while  asking  them  to  what  degree  various  traits(特征)—like    “honorable”or  “funny”—applied   to   their   current    self,their   future   self,a    current   other,or    a   future   other.As participants    answered,Hershfield's     team    recorded    which     parts    of    their     brains    lit     up. Unsurprisingly,people's  brains  were  most  active  when  thinking  about  their  current  selves  and least   active   when   thinking   about   a   current   other.But   the   team   found   that   participants'brain activity  while  considering  their   future  selves  more   closely  resembled  their  brain   activity  while thinking  about  a  current  other  rather  than  the  current  self.C.Put  in  practical  terms,when  thinking   of  yourself  in   a  month   or  a  year   or  a  decade,your  brain registers  that  person   in  ways  similar  to  how  it  would  register  Taylor  Swift  or  the  mailman. Understood   in   that   way,saving   for   retirement   is   the   equivalent   of   giving   money   away   to someone  else  entirely.D.In   light   of  Hershfield's   study,one   simple   question   arises:Is   it   possible   to   make   our   present selves  give  a  damn  about  our  future  selves?The  answers  are  anything  but  simple.E.Seen  through  the  lens  of  the  present   self  versus  the   future  self,our  self-defeating  actions—like choosing  to watch  television rather than  go  to  the  gym—suddenly  make  perfect  sense.We  get  to enjoy   the   very   concrete,immediate   benefits   of   our   actions   while    someone   else(namely,ourr future   selves)suffers    the   hypothetical(假设的),far-off   consequences.As   a   result,the   decisions we make for our present selves often look very different from our decisions for our future selves.We  believe  that  tomorrow  will  be  different.We  believe  that  we  will  be  different  tomorrow;but in  doing  so,we  prioritize  our  current  mood  over  the  consequences  of  our  inaction  for  the  future self.F.Understanding our procrastination( 拖 延 ) through  the  lens  of  the    present   and   future  selves,  we're  left with three possible  solutions:The  first  is  to  force  your  future  self to  do  whatever  your present  self doesn't  want  to  do.The  second  is  to  convince  your  present  self that  your  future  self is,in  fact,still  you.If  the  central  problem  is  that  we  think  of  our  future  selves  as  other  people, it  follows  that  trying  to  identify  more  closely  with  our  future  selves  will  encourage  us  to  make better  long-term  decisions.G.In  a  follow-up  study,Hershfield  wanted  to  explore  ways  to  bridge  the  disconnect  between  the present  and  future  selves  and  encourage  people  to   save  more   for  retirement.He   and  his  team took  photos   of  study  participants,and   then   used  image  processing   to  visually  age  their  faces. Participants were then placed in  a virtual reality  setting where  they  could  look into  a mirror  and see  their  aged  selves  looking  back  at  them.Participants  who  saw  their  aged  selves  said  they would  save  30%more  of  their  salary  for  retirement  than  the  control  group.H.Whatever your long-term goals may be—getting in better shape,launching your own business,writing a book—thinking about your deadline in terms of days rather than months or years can help you wrap your mind around how close the  future really is.I.The  third  solution  is  to  forget  about  your  future  self  and  use  your  present  self's  love  of  instant gratification     (满足感)to  your  advantage.While  the  two  tactics(手段)above can be effective in making   better   long-term   choices,in   the   end,you're   still   struggling   against   human   nature.Our brains  are  hard-wired  for  instant  gratification.Instead  of  fighting   your  present  self's  need  for immediate  rewards,why  not  use  it  to  your  advantage?When  most  of  us   set  goals,we  focus  on long-term  results  we  want  to   see—e.g.,losing  weight,getting   a  promotion,retiring   in   comfort, etc.While those visions  of our  future  selves  can  be  inspiring,when  it  comes  to  actually  doing the day-to-day  work,it  may  be  more  effective  to  reframe  activities  in  terms  of their  immediate,or  at least    very    near-term,rewards.J.Take  writing  this  article,for  instance.It's  easy  for  me  to  imagine  how  amazing  it  will  feel  at  the end   of  the   workday   to   have   this   article   done.This   isn't  just   my   opinion.Research   partners Kaitlin  Woolley  of  Cornell  University  and  Ayelet  Fishbach  of  the  University  of  Chicago  have made a career out of studying the differences between the goals that people achieve and the ones that  fall by  the wayside.K.“In  one  study,we  asked  people  online  about  the  goals  they  set  at  the  beginning  of the  year.Most people    set    goals    to    achieve    delayed,long-term    benefits,such    as    career    advancement,debt repayment,or  improved  health.We  asked  these  individuals  how  enjoyable  it  was  to  pursue  their goal,as well  as  how  important  their  goal  was.We  also  asked  whether  they  were  still  working  on their  goals  two  months  after  setting  them.We  found  that  enjoyment  predicted  people's  goal persistence  two  months  after  setting  the  goal  far  more  than  how  important  they  rated  their  goal to   be,”Woolley   said. L.This  pattern  held  true  across  a  wide  variety  of  goals   from   exercising   to   studying   to  eating healthier  foods.For  example,people  ate   50%more  of  a  healthy  food  when  directed  to  focus  on the  good  taste  rather  than  the  long-term  health  benefits.Other  studies  have  shown  a  greater uptake of exercise in people who were told to think of the enjoyment of doing the exercise now rather  than  future  health  gains.M.These  findings  suggest  that  when  it  comes  to  achieving  your  goals,enjoying  the  process  itself  is  more  important  than  wanting  the  long-term  benefits.In  other  words,present  self  trumps(战胜) future  self.Who  says  instant  gratification  has  to  be  a  bad  thing?By  all  means,set  ambitious  long-term  goals  for  your  future  self,but  when  it  comes  to  actually  following  through  day-to-  day,make  sure  your  present  self  knows  what's  in  it  for  her  too.",
+    "sentences": [
+      {
+        "text": "36.Our  brains  are  genetically  determined  to   satisfy  immediate  desires.",
+        "answer": "I"
+      },
+      {
+        "text": "37.Taken  in  a  practical  way,saving  for  post-work  years  is  like  giving  money  away  to  others.",
+        "answer": "C"
+      },
+      {
+        "text": "38.Research  found  that,as  regards  achievement  of  one's  goals,it  is  important  to  focus  more  on enjoying  the  process  than  the  long-term  benefits.",
+        "answer": "M"
+      },
+      {
+        "text": "39.Regarding  our  future  selves  as  still  being  ourselves  will  help  us  make  better  long-term  decisions.",
+        "answer": "F"
+      },
+      {
+        "text": "40.Savings rates in America have dropped in recent decades even though people's life expectancy has increased.",
+        "answer": "A"
+      },
+      {
+        "text": "41.Researchers  found  that  enjoyment  rather  than  importance  enabled  people  to  persist  in  their  goals.",
+        "answer": "K"
+      },
+      {
+        "text": "42.When  making  decisions,we  give  priority  to  our  current  frame  of mind  without  thinking  much  of the  consequences.",
+        "answer": "E"
+      },
+      {
+        "text": "43.People  ate  more  of  a  healthy  food  when  they  focused  on  its  good  taste  instead  of  its  long-term benefits.",
+        "answer": "L"
+      },
+      {
+        "text": "44.As  was   expected,when   people   thought   of  their   present   selves,their   brains   were   observed   to become more  active.",
+        "answer": "B"
+      },
+      {
+        "text": "45.Researchers found that participants who  saw the images  of their aged  selves would  save more  for their  later  years  than  those  who  didn't.",
+        "answer": "G"
+      }
+    ]
+  },
+  "readingComprehension": [
+    {
+      "id": 3,
+      "type": "readingComprehension",
+      "article": "People  often  wonder  why  some  entrepreneurs  have  greater  success  than  others.Is  it  habits, connections,luck,work   ethic   or   any   other   behavior?I   believe   the   key   to    success   is   willpower. Willpower  is  the  ability  to  control  yourself.It  is  a  strong  determination  that  allows  you  to  do something  difficult.It  is  a  behavior  we  are  born  with  more  than  one  we  learn;however,it  is  possible to  not  only  learn  it,but  also  strengthen  it  with  constant  exercise. Willpower  is just  like  a  muscle;to  keep  it  strong  you  need  to  constantly  exercise  it.People  with a  great  amount  of  willpower  have  the  discipline  to  develop  positive,successful  habits.Even  with  an incredible  amount  of  talent,without  the  discipline  and  motivation  to  create  positive  habits,it  can  be difficult to  achieve  success.Willpower  and  habits  go  hand  in  hand.It  is  critical  to  create  good  habits  and  take  the  actions necessary  to  stick  to  those  habits  day  in  and  day  out  for  greater  success.Almost  half  of  our  daily actions  are  part   of  our  habits   and  not   decisions,so   once  the  correct  habits   are  in  place,you   will automatically  perform  those  tasks  on  a  day-to-day  basis.The best way  to  create  and  stick  to  a  habit  is  to  have  a  strong  motivation.It's  easier  to  change your habits to lose weight if you have  a health issue and you want to be around longer for your kids, or  if your  business  is  something  you're  passionate  about.Having  a  valuable  outcome  associated  witha habit will help you  stick  to  that  habit  permanently.The   art   of   self-control   is   one   that   most   successful   individuals   have   mastered.Self-control enables you to  avoid  behaviors that  don't  contribute  to  your  success  and  adopt  those  that  do.Because  there  is  a  delayed  satisfaction  associated  with   self-control,it  can  be   easy  to   get  off track.However,if you  work  on  sticking  to  those  small  positive  habits  one  day  at  a  time,it  becomes easier to  stay  strong  and  achieve  that  delayed  reward.Once  a  reward  is  achieved,it  is  much  easier  to continue  sticking  to  your  habits.",
+      "questions": [
+        {
+          "question": "46.What  does  the  author  say  we  need  to  do  to  strengthen  our  willpower?",
+          "options": [
+            "A. Keep  it  under  control.  ",
+            "B. Learn    from    entrepreneurs.",
+            "C. Apply   it    continuously. ",
+            "D. Aim   at   success   determinedly."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "47.How  are  almost  half of our  daily  actions  performed  according  to  the  passage?",
+          "options": [
+            "A.Out   of   habit. ",
+            "B.With     determination. ",
+            "C.Like   muscle   building.",
+            " D.By     self-discipline."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "48.What  will  help  people  stick  to  doing  something  constructive  automatically?",
+          "options": [
+            "A. Practising  it  on   a  day-to-day  basis.",
+            "B. Associating  it  with  improving  health.",
+            "C. Possessing  a  reasonable  amount  of  talent.",
+            "D. Foreseeing  the  desired  outcome  it  will  yield."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "49.How  does  the  art  of  self-control  help  us  succeed?",
+          "options": [
+            "A. By  allowing  us  to  remain  clear-headed  permanently.",
+            "B. By  enabling  us  to  alter  our  behaviors  constantly.",
+            "C. By  enabling  us  to  take  positive  actions.",
+            "D. By  allowing  us  to  avoid  taking  risks."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "50.Why  can  it  be  difficult  for  us  to  maintain  self-control?",
+          "options": [
+            "A. Most  of us  are  not  in  the  habit  of  exercising  self-control.",
+            "B. We  may  not  get  immediate  rewards  from  self-control.",
+            "C. Self-control  tends  to  be  associated  with  pains.",
+            "D. Self-control  only  brings  about  small  benefits."
+          ],
+          "answer": "B"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "readingComprehension",
+      "article": "Today,most  scientific  research  is  funded  by  government  grants,companies  doing  research  and development,and   non-profit   foundations.As   a   society,we   reap   the   rewards   from   this   science,but we  also  help  pay  for  it.You  indirectly  support  science  through  taxes  you  pay,products  and  services you  purchase,and  donations  you  make.Funding  for  science  has  changed  with  the  times.Historically,science  has  been  largely  supported through   private   patronage(资助),church   sponsorship,or   simply  paying   for  the  research  yourself. Today,researchers  are  likely  to  be   funded  by   a  mix   of  grants  from  various  government   agencies, institutions,and    foundations.Other     research    is     funded     by    private     companies.Such     corporate sponsorship  is  widespread  in  some  fields.Almost  75%of  U.S.clinical  trials  in  medicine  are  paid  for by  private  companies.And,of  course,some   researchers   today   still   fund  small-scale   studies  out  of their   own    pockets.Most   of   us    can't    afford   to    do   nuclear    research   as    a    private   hobby,but birdwatchers,rock  collectors,and  others  can  do  real  research  on  a  limited  budget.In  a  perfect  world,money  wouldn't  matter—all  scientific  studies  would  be  completely  objective.But  in  the  real  world,funding  may  introduce  biases.Drug  research  sponsored  by  the  pharmaceutical(制药的) industry  is  more  likely  to  end  up  favoring  the  drug  under  consideration  than  studies sponsored  by   government   grants   or   charitable   organizations.Similarly,nutrition   research   sponsored by   the   food   industry   is   more   likely   to    end   up   favoring   the    food   under   consideration   than independently  funded  research.So  what  should  we  make  of  all  this?Should  we  ignore  any  research  funded  by  companies  orr special    interest    groups?Certainly    not.These    groups    provide    invaluable    funding    for    scientific research.Furthermore,science  has  many  safeguards  in  place  to  catch  instances  of  bias  that   affect research   outcomes.Ultimately,misleading   results    will   be    corrected   as    science   proceeds;however, this  process  takes  time.Meanwhile,it  pays  to  examine  studies  funded  by  industry  or  special  interest groups  with  extra  care.Are  the  results  consistent  with  other  independently  funded   studies?What  do other  scientists  have   to  say  about  this  research?A   little  examination  can  go  a  long  way   towards identifying  bias  associated  with  the  funding  source.",
+      "questions": [
+        {
+          "question": "51.What  does  the  passage  mainly  discuss  regarding  scientific  research?",
+          "options": [
+            "A. Its     foundation. ",
+            "B. Its     prospect.",
+            "C. Its     rewards.",
+            "D. Its     funding."
+          ],
+          "answer": "D"
+        },
+        {
+          "question": "52.What  do  we  learn  from  the  passage  about  researchers  like  birdwatchers  and  rock  collectors?",
+          "options": [
+            "A. They  have   little  access  to   government  funding.",
+            "B. They  can  do  research  with  limited  resources.",
+            "C. They  can  do  amateur  work  in  their  own  fields.",
+            "D. They  have  no  means  for  large-scale  research."
+          ],
+          "answer": "B"
+        },
+        {
+          "question": "53.What  would  scientific  studies  look  like  in  a  perfect  world  according  to  the  author?",
+          "options": [
+            "A. They  would  be  totally  unbiased.",
+            "B. They  would  be  independently  funded.",
+            "C. They  would  be  responsibly  conducted.",
+            "D. They  would  be  strictly  supervised."
+          ],
+          "answer": "A"
+        },
+        {
+          "question": "54.What  does  the  author  say  about  companies  and  special  interest  groups?",
+          "options": [
+            "A. They  try  hard  to  pull  down  the  safeguards  for  research.",
+            "B. They  make  extra  efforts  to  research  their  own  products.",
+            "C. They  provide  valuable  resources  for  scientific  research.",
+            "D. They  reap  the  most  benefits  from   scientific  research."
+          ],
+          "answer": "C"
+        },
+        {
+          "question": "55.What  does  the  author  think  of  research  funded  by  industry  or  special  interest  groups?",
+          "options": [
+            "A. They  try  hard  to  pull  down  the  safeguards  for  research.",
+            "B. They  make  extra  efforts  to  research  their  own  products.",
+            "C. They  provide  valuable  resources  for  scientific  research.",
+            "D. They  reap  the  most  benefits  from   scientific  research."
+          ],
+          "answer": "C"
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "id": 5,
+    "type": "translation",
+    "chinese": "四合院 (siheyuan)   是中国一种传统的住宅建筑，其特点是房屋建造在一个院子的四周，将院子 合围在中间。四合院通常冬暖夏凉，环境舒适，尤其适合大家庭居住。四合院在中国各地有多种类 型，其中以北京的四合院最为典型。如今，随着现代城市的发展，传统的四合院已逐渐减少，但因其独 特的建筑风格，四合院对中国文化的传承和中国历史的研究具有重要意义。",
+    "reference": "Traditional Chinese culture still plays an important role in modern society. For example, the Spring Festival, as the most important traditional festival in China, is not only a time for family reunion but also an important carrier for inheriting Chinese culture."
+  }
+}

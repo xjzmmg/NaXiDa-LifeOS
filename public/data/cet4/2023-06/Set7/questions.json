@@ -1,0 +1,152 @@
+{
+  "wordFilling": {
+    "id": 701,
+    "type": "wordFilling",
+    "passage": "Online education has grown ___26___ in the past decade, accelerated further by the COVID-19 pandemic. Students of all ages can now access courses from top universities without leaving their homes. However, this shift has not been without ___27___ . One of the most common complaints from online learners is the lack of immediate feedback. In a traditional classroom, a teacher can gauge a student's understanding in ___28___ — through facial expressions, body language, and the quality of questions asked. Online, these subtle signals are often ___29___ . Another significant challenge is the requirement for greater self-discipline. Without the structure of a physical classroom and the presence of peers, many students find it difficult to stay ___30___ throughout an entire course. Some researchers argue that online learning may actually widen the ___31___ gap between students from different socioeconomic backgrounds, as not all families have access to reliable internet or a quiet study environment. Despite these challenges, proponents point out that online education has also expanded access for learners in remote areas who would otherwise have no ___32___ to higher education. The most effective approach, many experts believe, is a blended model that ___33___ the strengths of both online and in-person instruction, giving students the flexibility of digital learning while ___34___ regular opportunities for face-to-face interaction. As technology continues to improve, it is ___35___ that online education will play an increasingly important role in the future of learning.",
+    "wordBank": [
+      "A. dramatically",
+      "B. challenges",
+      "C. real-time",
+      "D. motivated",
+      "E. rapidly",
+      "F. dismissed",
+      "G. dramatically",
+      "H. motivated",
+      "I. access",
+      "J. combines",
+      "K. providing",
+      "L. likely",
+      "M. learning",
+      "N. achievement",
+      "O. learning"
+    ],
+    "blanks": [
+      {
+        "position": 1,
+        "answer": "A"
+      },
+      {
+        "position": 2,
+        "answer": "B"
+      },
+      {
+        "position": 3,
+        "answer": "C"
+      },
+      {
+        "position": 4,
+        "answer": "F"
+      },
+      {
+        "position": 5,
+        "answer": "H"
+      },
+      {
+        "position": 6,
+        "answer": "N"
+      },
+      {
+        "position": 7,
+        "answer": "I"
+      },
+      {
+        "position": 8,
+        "answer": "J"
+      },
+      {
+        "position": 9,
+        "answer": "K"
+      },
+      {
+        "position": 10,
+        "answer": "L"
+      }
+    ]
+  },
+  "paragraphMatching": {
+    "id": 702,
+    "type": "paragraphMatching",
+    "passage": "A. Sleep deprivation has become a public health epidemic in modern society. Studies show that the average person sleeps nearly two hours less per night than they did a century ago. This decline is largely attributed to the widespread use of electric lights, which allow people to extend their waking hours well into the night. Screens from smartphones and computers emit blue light that suppresses the production of melatonin, the hormone that regulates sleep.\nB. The consequences of insufficient sleep extend far beyond feeling tired. Chronic sleep deprivation has been linked to a range of serious health problems, including obesity, heart disease, diabetes, and depression. Research from Harvard Medical School indicates that sleeping fewer than six hours a night increases the risk of colorectal cancer by nearly 50 percent. Additionally, lack of sleep impairs cognitive function, reducing memory, concentration, and decision-making ability.\nC. Perhaps most alarming is the connection between sleep deprivation and mental health. A large-scale study in the United Kingdom found that people who sleep less than five hours a night are three times more likely to develop depression. Sleep also plays a critical role in processing emotional experiences. During deep sleep, the brain consolidates positive emotional memories and filters out negative ones, helping to maintain emotional balance.\nD. The economic impact of sleep deprivation is also significant. The Rand Corporation estimated that the United States loses approximately $411 billion annually due to sleep-deprived workers. This represents about 2.28 percent of the country's gross domestic product. Poor sleep reduces productivity, increases absenteeism, and contributes to workplace accidents.\nE. On a positive note, scientists are making remarkable progress in understanding sleep. Recent research has identified a \"glymphatic system\" in the brain that clears out toxic proteins during sleep, potentially explaining why sleep is essential for preventing neurodegenerative diseases like Alzheimer's. This discovery could lead to new treatments that mimic the brain's natural cleaning process.\nF. Experts recommend several strategies for improving sleep quality. Maintaining a consistent sleep schedule, even on weekends, helps regulate the body's internal clock. Reducing screen time before bed and keeping bedrooms cool and dark also promote better sleep. Regular exercise can improve sleep quality, but vigorous workouts should be avoided within three hours of bedtime. With these changes, most people can significantly improve both the quantity and quality of their sleep.",
+    "sentences": [
+      {
+        "text": "36. Lack of sleep is associated with multiple serious medical conditions.",
+        "answer": "B"
+      },
+      {
+        "text": "37. Insufficient sleep greatly harms the economy through lost productivity.",
+        "answer": "D"
+      },
+      {
+        "text": "38. The brain uses sleep time to eliminate harmful substances that build up during waking hours.",
+        "answer": "E"
+      },
+      {
+        "text": "39. People can improve their sleep quality through specific behavioral changes.",
+        "answer": "F"
+      },
+      {
+        "text": "40. The brain processes emotional memories during deep sleep, affecting mental health.",
+        "answer": "C"
+      }
+    ]
+  },
+  "readingComprehension": {
+    "id": 703,
+    "type": "readingComprehension",
+    "article": "Volunteering is often portrayed as an activity that benefits the community, but mounting evidence suggests that volunteers receive almost as much as they give. A growing body of research links volunteering to improved mental health, longer life expectancy, and greater life satisfaction.\nOne of the most consistent findings is that volunteering reduces symptoms of depression. A meta-analysis of 40 studies found that people who volunteered regularly reported significantly lower levels of depression compared to non-volunteers. The researchers believe this effect is partly due to the social connections that volunteering creates. Helping others can also provide a sense of purpose, particularly for people who have recently experienced major life changes such as retirement or the loss of a loved one.\nInterestingly, not all volunteering is equally beneficial. Studies show that the relationship between volunteering and well-being depends on the type of volunteer work and the motivation behind it. People who volunteer primarily for personal gain — such as to boost their resume or network — show smaller well-being improvements than those who volunteer out of genuine concern for others. This suggests that the psychological benefits of volunteering come not just from the activity itself, but from the quality of the social interactions and the sense of meaning it provides.\nAnother important factor is frequency. While even occasional volunteering can have positive effects, research indicates that the benefits increase with regularity. People who volunteer at least once a month report higher levels of happiness than those who volunteer less frequently, regardless of the total number of hours spent volunteering.",
+    "questions": [
+      {
+        "question": "41. What does the research say about volunteering and depression?",
+        "options": [
+          "A. Volunteering increases depression in most people.",
+          "B. Regular volunteers report lower depression levels.",
+          "C. Volunteering has no effect on mental health.",
+          "D. Only occasional volunteering reduces depression."
+        ],
+        "answer": "B"
+      },
+      {
+        "question": "42. According to the passage, what determines whether volunteering improves well-being?",
+        "options": [
+          "A. The amount of time spent volunteering.",
+          "B. The type of organization and its funding.",
+          "C. The motivation behind volunteering.",
+          "C. The number of people helped."
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "43. What is the ideal frequency of volunteering for maximum benefit?",
+        "options": [
+          "A. Once a year.",
+          "B. Every day.",
+          "C. At least once a month.",
+          "D. Only during holidays."
+        ],
+        "answer": "C"
+      },
+      {
+        "question": "44. What is the main purpose of this passage?",
+        "options": [
+          "A. To encourage people to start volunteering.",
+          "B. To present research on why volunteering benefits the volunteer.",
+          "C. To compare different types of volunteer work.",
+          "D. To argue that volunteering should be paid."
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "translation": {
+    "id": 704,
+    "type": "translation",
+    "chinese": "健康的生活方式是幸福人生的基础。充足的睡眠、均衡的饮食和适量的运动被认为是健康的三大支柱。然而，在现代社会，很多人因为工作压力大而忽视了这些基本需求。研究表明，长期睡眠不足不仅会影响工作效率，还可能导致严重的健康问题。因此，我们应该在繁忙的生活中抽出时间来照顾自己的身体和心理健康。",
+    "reference": "A healthy lifestyle is the foundation of a happy life. Adequate sleep, a balanced diet, and moderate exercise are considered the three pillars of health. However, in modern society, many people neglect these basic needs due to work pressure. Research shows that chronic sleep deprivation not only reduces work efficiency but may also lead to serious health problems. Therefore, we should take time out of our busy lives to take care of our physical and mental health."
+  },
+  "writing": {
+    "id": 705,
+    "type": "writing",
+    "topic": "For this part, you are allowed 30 minutes to write a composition on the topic: The Importance of Healthy Lifestyle. You should write at least 120 words but no more than 180 words.",
+    "tips": "You should illustrate your point with specific reasons and examples. Write your composition on the Answer Sheet."
+  }
+}

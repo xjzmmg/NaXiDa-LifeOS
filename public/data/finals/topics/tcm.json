@@ -1,0 +1,14 @@
+{
+  "id": "tcm",
+  "subject": "中药学",
+  "label": "中药学",
+  "cards": [
+    { "id": "tcm_1", "question": "麻黄的功效是？", "answer": "发汗解表，宣肺平喘，利水消肿。" },
+    { "id": "tcm_2", "question": "桂枝的功效是？", "answer": "发汗解肌，温通经脉，助阳化气。" },
+    { "id": "tcm_3", "question": "紫苏的功效是？", "answer": "解表散寒，行气和胃，解鱼蟹毒。" },
+    { "id": "tcm_4", "question": "“十九畏”中，人参畏什么？", "answer": "五灵脂。" },
+    { "id": "tcm_5", "question": "石膏的归经？", "answer": "肺、胃经。" },
+    { "id": "tcm_6", "question": "知母的功效？", "answer": "清热泻火，滋阴润燥。" },
+    { "id": "tcm_7", "question": "黄连的功效？", "answer": "清热燥湿，泻火解毒。" }
+  ]
+}
